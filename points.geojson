@@ -70315,6 +70315,36 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          17.408486,
+          48.865355
+        ]
+      },
+      "properties": {
+        "title": "Les 3 779 m²: 90 106",
+        "price": 81095,
+        "price_label": "81 095 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/225015948/les-3-779-m.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=17.408486&y=48.865355&z=17&source=coor&id=17.408486,48.865355",
+        "link": "https://reality.bazos.cz/inzerat/225015948/les-3-779-m.php",
+        "verdict": "secondary",
+        "suitability_tier": "secondary",
+        "pin_color": "#f9a825",
+        "marker-color": "#f9a825",
+        "flags": [
+          "NARROW_PLOT",
+          "PROTECTED_AREA",
+          "SECONDARY_ONLY",
+          "LIKELY_NONBUILDABLE"
+        ],
+        "druh_pozemku": "lesní pozemek"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           17.542795,
           48.853321
         ]
@@ -116427,33 +116457,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.65433,
-          49.731613
-        ]
-      },
-      "properties": {
-        "title": "Prodej pozemků v k.ú. Útěchov u Moravské Třebové (2): 436 000",
-        "price": 436000,
-        "price_label": "436 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/226569919/prodej-pozemku-v-ku-utechov-u-moravske-trebove-2.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=16.65433&y=49.731613&z=17&source=coor&id=16.65433,49.731613",
-        "link": "https://reality.bazos.cz/inzerat/226569919/prodej-pozemku-v-ku-utechov-u-moravske-trebove-2.php",
-        "verdict": "primary_conditional",
-        "suitability_tier": "primary_conditional",
-        "pin_color": "#1565c0",
-        "marker-color": "#1565c0",
-        "flags": [
-          "LIKELY_NONBUILDABLE"
-        ],
-        "druh_pozemku": "trvalý travní porost"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           16.644553,
           49.728388
         ]
@@ -116609,35 +116612,6 @@
           "SMALL_PLOT"
         ],
         "druh_pozemku": "lesní pozemek"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.851155,
-          49.090701
-        ]
-      },
-      "properties": {
-        "title": "Prodám stavební pozemek v k.ú. Milešovice (2): 117 000",
-        "price": 117000,
-        "price_label": "117 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/226572518/prodam-stavebni-pozemek-v-ku-milesovice-2.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=16.851155&y=49.090701&z=17&source=coor&id=16.851155,49.090701",
-        "link": "https://reality.bazos.cz/inzerat/226572518/prodam-stavebni-pozemek-v-ku-milesovice-2.php",
-        "verdict": "primary_conditional",
-        "suitability_tier": "primary_conditional",
-        "pin_color": "#1565c0",
-        "marker-color": "#1565c0",
-        "flags": [
-          "NARROW_PLOT",
-          "ZPF_SOIL",
-          "SMALL_PLOT"
-        ],
-        "druh_pozemku": "orná půda"
       }
     },
     {
@@ -136858,6 +136832,34 @@
           "PIN_HIT_COMMON_LAND"
         ],
         "druh_pozemku": "ostatní plocha"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.279169,
+          50.255104
+        ]
+      },
+      "properties": {
+        "title": "Zemědělská půda, prodej, Lešany, Nelahozeves, Mělník: 104 814",
+        "price": 104814,
+        "price_label": "104 814 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/227076064/zemedelska-puda-prodej-lesany-nelahozeves-melnik.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=14.279169&y=50.255104&z=17&source=coor&id=14.279169,50.255104",
+        "link": "https://reality.bazos.cz/inzerat/227076064/zemedelska-puda-prodej-lesany-nelahozeves-melnik.php",
+        "verdict": "primary_conditional",
+        "suitability_tier": "primary_conditional",
+        "pin_color": "#1565c0",
+        "marker-color": "#1565c0",
+        "flags": [
+          "ZPF_SOIL",
+          "LIKELY_NONBUILDABLE"
+        ],
+        "druh_pozemku": "orná půda"
       }
     }
   ]

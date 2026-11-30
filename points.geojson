@@ -59493,6 +59493,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          17.871215,
+          49.293453
+        ]
+      },
+      "properties": {
+        "title": "Prodej lesa 17966 m² — Všemina, Zlín, Zlínský kraj",
+        "price": 180000,
+        "price_label": "180 000 Kč",
+        "source": "sreality",
+        "guid": "sreality:1902583884",
+        "mapy_url": "https://mapy.cz/zakladni?x=17.871215&y=49.293453&z=17&source=coor&id=17.871215,49.293453",
+        "link": "https://www.sreality.cz/detail/prodej/pozemek/les/vsemina-vsemina-/1902583884",
+        "verdict": "secondary",
+        "suitability_tier": "secondary",
+        "pin_color": "#f9a825",
+        "marker-color": "#f9a825",
+        "flags": [
+          "SECONDARY_ONLY",
+          "LOW_CONFIDENCE_LOCATION",
+          "LIKELY_NONBUILDABLE"
+        ],
+        "druh_pozemku": "lesní pozemek"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           17.618438,
           49.035216
         ]
@@ -69446,63 +69475,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.0727,
-          49.47501
-        ]
-      },
-      "properties": {
-        "title": "Prodej pole 4869 m² — Kanice, Domažlice, Plzeňský kraj",
-        "price": 267795,
-        "price_label": "267 795 Kč",
-        "source": "sreality",
-        "guid": "sreality:3040022604",
-        "mapy_url": "https://mapy.cz/zakladni?x=13.0727&y=49.47501&z=17&source=coor&id=13.0727,49.47501",
-        "link": "https://www.sreality.cz/detail/prodej/pozemek/pole/kanice-kanice-/3040022604"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.585549,
-          49.767986
-        ]
-      },
-      "properties": {
-        "title": "Prodej pole 9777 m² — Uhelná Příbram, Havlíčkův Brod, Kraj Vysočina",
-        "price": 332418,
-        "price_label": "332 418 Kč",
-        "source": "sreality",
-        "guid": "sreality:1243811916",
-        "mapy_url": "https://mapy.cz/zakladni?x=15.585549&y=49.767986&z=17&source=coor&id=15.585549,49.767986",
-        "link": "https://www.sreality.cz/detail/prodej/pozemek/pole/uhelna-pribram-uhelna-pribram-/1243811916"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          17.027554,
-          49.406449
-        ]
-      },
-      "properties": {
-        "title": "Prodej pole 5212 m² — Myslejovice, Prostějov, Olomoucký kraj",
-        "price": 213692,
-        "price_label": "213 692 Kč",
-        "source": "sreality",
-        "guid": "sreality:237178956",
-        "mapy_url": "https://mapy.cz/zakladni?x=17.027554&y=49.406449&z=17&source=coor&id=17.027554,49.406449",
-        "link": "https://www.sreality.cz/detail/prodej/pozemek/pole/myslejovice-myslejovice-/237178956"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           16.524455,
           48.981187
         ]
@@ -69560,87 +69532,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.069512,
-          49.472649
-        ]
-      },
-      "properties": {
-        "title": "Zemědělská půda, prodej, Kanice, Domažlice: 267 795",
-        "price": 267795,
-        "price_label": "267 795 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/224995206/zemedelska-puda-prodej-kanice-domazlice.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=13.069512&y=49.472649&z=17&source=coor&id=13.069512,49.472649",
-        "link": "https://reality.bazos.cz/inzerat/224995206/zemedelska-puda-prodej-kanice-domazlice.php",
-        "verdict": "primary_conditional",
-        "suitability_tier": "primary_conditional",
-        "pin_color": "#1565c0",
-        "marker-color": "#1565c0",
-        "flags": [
-          "LIKELY_NONBUILDABLE"
-        ],
-        "druh_pozemku": "orná půda"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.592069,
-          49.76593
-        ]
-      },
-      "properties": {
-        "title": "Zemědělská půda, prodej, Uhelná Příbram, Havlíčkův Brod: 332 418",
-        "price": 332418,
-        "price_label": "332 418 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/224995175/zemedelska-puda-prodej-uhelna-pribram-havlickuv-brod.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=15.592069&y=49.76593&z=17&source=coor&id=15.592069,49.76593",
-        "link": "https://reality.bazos.cz/inzerat/224995175/zemedelska-puda-prodej-uhelna-pribram-havlickuv-brod.php",
-        "verdict": "primary_conditional",
-        "suitability_tier": "primary_conditional",
-        "pin_color": "#1565c0",
-        "marker-color": "#1565c0",
-        "flags": [
-          "SMALL_PLOT"
-        ],
-        "druh_pozemku": "orná půda"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          17.045172,
-          49.407982
-        ]
-      },
-      "properties": {
-        "title": "Zemědělská půda, prodej, Myslejovice, Prostějov: 213 692",
-        "price": 213692,
-        "price_label": "213 692 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/224994848/zemedelska-puda-prodej-myslejovice-prostejov.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=17.045172&y=49.407982&z=17&source=coor&id=17.045172,49.407982",
-        "link": "https://reality.bazos.cz/inzerat/224994848/zemedelska-puda-prodej-myslejovice-prostejov.php",
-        "verdict": "primary_conditional",
-        "suitability_tier": "primary_conditional",
-        "pin_color": "#1565c0",
-        "marker-color": "#1565c0",
-        "flags": [
-          "LIKELY_NONBUILDABLE"
-        ],
-        "druh_pozemku": "orná půda"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           16.530866,
           48.989133
         ]
@@ -69663,44 +69554,6 @@
           "LIKELY_NONBUILDABLE"
         ],
         "druh_pozemku": "orná půda"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.776631,
-          50.417706
-        ]
-      },
-      "properties": {
-        "title": "Prodej pole 7520 m² — Kovanec, Mladá Boleslav, Středočeský kraj",
-        "price": 391040,
-        "price_label": "391 040 Kč",
-        "source": "sreality",
-        "guid": "sreality:1714622540",
-        "mapy_url": "https://mapy.cz/zakladni?x=14.776631&y=50.417706&z=17&source=coor&id=14.776631,50.417706",
-        "link": "https://www.sreality.cz/detail/prodej/pozemek/pole/kovanec-kovanec-/1714622540"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.660512,
-          49.981494
-        ]
-      },
-      "properties": {
-        "title": "Prodej louky 2176 m² — Jeníkovice, Pardubice, Pardubický kraj",
-        "price": 80512,
-        "price_label": "80 512 Kč",
-        "source": "sreality",
-        "guid": "sreality:2449674316",
-        "mapy_url": "https://mapy.cz/zakladni?x=15.660512&y=49.981494&z=17&source=coor&id=15.660512,49.981494",
-        "link": "https://www.sreality.cz/detail/prodej/pozemek/louka/jenikovice-jenikovice-/2449674316"
       }
     },
     {
@@ -71492,6 +71345,35 @@
           "SMALL_PLOT"
         ],
         "druh_pozemku": "orná půda"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.908536,
+          49.74309
+        ]
+      },
+      "properties": {
+        "title": "Les 42 196 m², Podíl 19 % o výměře 7 912 m²: 129 805",
+        "price": 129805,
+        "price_label": "129 805 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/225018347/les-42-196-m-podil-19-o-vymere-7-912-m.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=17.908536&y=49.74309&z=17&source=coor&id=17.908536,49.74309",
+        "link": "https://reality.bazos.cz/inzerat/225018347/les-42-196-m-podil-19-o-vymere-7-912-m.php",
+        "verdict": "secondary",
+        "suitability_tier": "secondary",
+        "pin_color": "#f9a825",
+        "marker-color": "#f9a825",
+        "flags": [
+          "SECONDARY_ONLY",
+          "CO_OWNERSHIP",
+          "LIKELY_NONBUILDABLE"
+        ],
+        "druh_pozemku": "lesní pozemek"
       }
     },
     {
@@ -141529,6 +141411,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          18.088113,
+          49.8763
+        ]
+      },
+      "properties": {
+        "title": "Prodej lesních pozemků v k.ú. Velká Polom: 57 000",
+        "price": 57000,
+        "price_label": "57 000 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/227156232/prodej-lesnich-pozemku-v-ku-velka-polom.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=18.088113&y=49.8763&z=17&source=coor&id=18.088113,49.8763",
+        "link": "https://reality.bazos.cz/inzerat/227156232/prodej-lesnich-pozemku-v-ku-velka-polom.php",
+        "verdict": "secondary",
+        "suitability_tier": "secondary",
+        "pin_color": "#f9a825",
+        "marker-color": "#f9a825",
+        "flags": [
+          "NARROW_PLOT",
+          "SECONDARY_ONLY",
+          "LIKELY_NONBUILDABLE"
+        ],
+        "druh_pozemku": "lesní pozemek"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.991257,
           50.188329
         ]
@@ -141548,6 +141459,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          14.271422,
+          50.469058
+        ]
+      },
+      "properties": {
+        "title": "Prodej lesních pozemků k.ú. Chodouny: 205 000",
+        "price": 205000,
+        "price_label": "205 000 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/227157270/prodej-lesnich-pozemku-ku-chodouny.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=14.271422&y=50.469058&z=17&source=coor&id=14.271422,50.469058",
+        "link": "https://reality.bazos.cz/inzerat/227157270/prodej-lesnich-pozemku-ku-chodouny.php",
+        "verdict": "secondary",
+        "suitability_tier": "secondary",
+        "pin_color": "#f9a825",
+        "marker-color": "#f9a825",
+        "flags": [
+          "SECONDARY_ONLY",
+          "LIKELY_NONBUILDABLE"
+        ],
+        "druh_pozemku": "lesní pozemek"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.25048,
           50.473169
         ]
@@ -141559,7 +141498,17 @@
         "source": "sreality",
         "guid": "sreality:3620692044",
         "mapy_url": "https://mapy.cz/zakladni?x=14.25048&y=50.473169&z=17&source=coor&id=14.25048,50.473169",
-        "link": "https://www.sreality.cz/detail/prodej/pozemek/les/chodouny-chodouny-/3620692044"
+        "link": "https://www.sreality.cz/detail/prodej/pozemek/les/chodouny-chodouny-/3620692044",
+        "verdict": "primary_candidate",
+        "suitability_tier": "primary_candidate",
+        "pin_color": "#2e7d32",
+        "marker-color": "#2e7d32",
+        "flags": [
+          "FLOOD_HAZARD",
+          "LOW_CONFIDENCE_LOCATION",
+          "PIN_HIT_COMMON_LAND"
+        ],
+        "druh_pozemku": "ostatní plocha"
       }
     },
     {
@@ -141588,6 +141537,337 @@
           "SMALL_PLOT"
         ],
         "druh_pozemku": "zahrada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.809019,
+          49.908691
+        ]
+      },
+      "properties": {
+        "title": "Prodej, pozemek, 29 124 m,  77, Zábřeh - Václavov, Česko: 390 000",
+        "price": 390000,
+        "price_label": "390 000 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/227158676/prodej-pozemek-29-124-m-77-zabreh-vaclavov-cesko.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=16.809019&y=49.908691&z=17&source=coor&id=16.809019,49.908691",
+        "link": "https://reality.bazos.cz/inzerat/227158676/prodej-pozemek-29-124-m-77-zabreh-vaclavov-cesko.php",
+        "verdict": "secondary",
+        "suitability_tier": "secondary",
+        "pin_color": "#f9a825",
+        "marker-color": "#f9a825",
+        "flags": [
+          "SECONDARY_ONLY",
+          "LIKELY_NONBUILDABLE"
+        ],
+        "druh_pozemku": "lesní pozemek"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.82834,
+          49.90823
+        ]
+      },
+      "properties": {
+        "title": "Prodej lesa 29124 m² — Zábřeh – Václavov, Šumperk, Olomoucký kraj",
+        "price": 390000,
+        "price_label": "390 000 Kč",
+        "source": "sreality",
+        "guid": "sreality:2379178060",
+        "mapy_url": "https://mapy.cz/zakladni?x=16.82834&y=49.90823&z=17&source=coor&id=16.82834,49.90823",
+        "link": "https://www.sreality.cz/detail/prodej/pozemek/les/zabreh-vaclavov-/2379178060",
+        "verdict": "primary_candidate",
+        "suitability_tier": "primary_candidate",
+        "pin_color": "#2e7d32",
+        "marker-color": "#2e7d32",
+        "flags": [
+          "RADON_HIGH",
+          "LOW_CONFIDENCE_LOCATION",
+          "DRUH_CONTRADICTS_TITLE"
+        ],
+        "druh_pozemku": "zastavěná plocha a nádvoří"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.28213,
+          50.464001
+        ]
+      },
+      "properties": {
+        "title": "Prodej lesních pozemků k.ú. Vetlá: 155 000",
+        "price": 155000,
+        "price_label": "155 000 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/227160100/prodej-lesnich-pozemku-ku-vetla.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=14.28213&y=50.464001&z=17&source=coor&id=14.28213,50.464001",
+        "link": "https://reality.bazos.cz/inzerat/227160100/prodej-lesnich-pozemku-ku-vetla.php",
+        "verdict": "secondary",
+        "suitability_tier": "secondary",
+        "pin_color": "#f9a825",
+        "marker-color": "#f9a825",
+        "flags": [
+          "SECONDARY_ONLY",
+          "LIKELY_NONBUILDABLE"
+        ],
+        "druh_pozemku": "lesní pozemek"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.897791,
+          48.915085
+        ]
+      },
+      "properties": {
+        "title": "Prodej lesa 4075 m² — Vrbice, Břeclav, Jihomoravský kraj",
+        "price": 155000,
+        "price_label": "155 000 Kč",
+        "source": "sreality",
+        "guid": "sreality:635396172",
+        "mapy_url": "https://mapy.cz/zakladni?x=16.897791&y=48.915085&z=17&source=coor&id=16.897791,48.915085",
+        "link": "https://www.sreality.cz/detail/prodej/pozemek/les/vrbice-vrbice-/635396172",
+        "verdict": "primary_candidate",
+        "suitability_tier": "primary_candidate",
+        "pin_color": "#2e7d32",
+        "marker-color": "#2e7d32",
+        "flags": [
+          "LOW_CONFIDENCE_LOCATION",
+          "DRUH_CONTRADICTS_TITLE"
+        ],
+        "druh_pozemku": "zastavěná plocha a nádvoří"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.300964,
+          50.542244
+        ]
+      },
+      "properties": {
+        "title": "Prodej lesních pozemků k.ú. Veselá u Semil: 67 000",
+        "price": 67000,
+        "price_label": "67 000 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/227160783/prodej-lesnich-pozemku-ku-vesela-u-semil.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=15.300964&y=50.542244&z=17&source=coor&id=15.300964,50.542244",
+        "link": "https://reality.bazos.cz/inzerat/227160783/prodej-lesnich-pozemku-ku-vesela-u-semil.php",
+        "verdict": "secondary",
+        "suitability_tier": "secondary",
+        "pin_color": "#f9a825",
+        "marker-color": "#f9a825",
+        "flags": [
+          "SECONDARY_ONLY",
+          "LIKELY_NONBUILDABLE",
+          "SMALL_PLOT"
+        ],
+        "druh_pozemku": "lesní pozemek"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.116334,
+          49.390372
+        ]
+      },
+      "properties": {
+        "title": "Prodej lesního pozemku k.ú. Vráž u Písku: 189 000",
+        "price": 189000,
+        "price_label": "189 000 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/227161710/prodej-lesniho-pozemku-ku-vraz-u-pisku.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=14.116334&y=49.390372&z=17&source=coor&id=14.116334,49.390372",
+        "link": "https://reality.bazos.cz/inzerat/227161710/prodej-lesniho-pozemku-ku-vraz-u-pisku.php",
+        "verdict": "secondary",
+        "suitability_tier": "secondary",
+        "pin_color": "#f9a825",
+        "marker-color": "#f9a825",
+        "flags": [
+          "RADON_HIGH",
+          "SECONDARY_ONLY",
+          "LIKELY_NONBUILDABLE"
+        ],
+        "druh_pozemku": "lesní pozemek"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.984421,
+          49.611811
+        ]
+      },
+      "properties": {
+        "title": "Prodej lesního pozemku k.ú. Olbramice u Vilémova: 283 000",
+        "price": 283000,
+        "price_label": "283 000 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/227162661/prodej-lesniho-pozemku-ku-olbramice-u-vilemova.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=16.984421&y=49.611811&z=17&source=coor&id=16.984421,49.611811",
+        "link": "https://reality.bazos.cz/inzerat/227162661/prodej-lesniho-pozemku-ku-olbramice-u-vilemova.php",
+        "verdict": "secondary",
+        "suitability_tier": "secondary",
+        "pin_color": "#f9a825",
+        "marker-color": "#f9a825",
+        "flags": [
+          "SECONDARY_ONLY",
+          "LIKELY_NONBUILDABLE"
+        ],
+        "druh_pozemku": "lesní pozemek"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.001471,
+          49.613493
+        ]
+      },
+      "properties": {
+        "title": "Prodej lesa 4709 m² — Olbramice, Olomouc, Olomoucký kraj",
+        "price": 283000,
+        "price_label": "283 000 Kč",
+        "source": "sreality",
+        "guid": "sreality:2933874764",
+        "mapy_url": "https://mapy.cz/zakladni?x=17.001471&y=49.613493&z=17&source=coor&id=17.001471,49.613493",
+        "link": "https://www.sreality.cz/detail/prodej/pozemek/les/olbramice-olbramice-/2933874764",
+        "verdict": "primary_candidate",
+        "suitability_tier": "primary_candidate",
+        "pin_color": "#2e7d32",
+        "marker-color": "#2e7d32",
+        "flags": [
+          "LOW_CONFIDENCE_LOCATION",
+          "DRUH_CONTRADICTS_TITLE"
+        ],
+        "druh_pozemku": "zastavěná plocha a nádvoří"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.975972,
+          50.339252
+        ]
+      },
+      "properties": {
+        "title": "Prodej pozemků v k.ú. Starý Ples (2): 278 000",
+        "price": 278000,
+        "price_label": "278 000 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/227163364/prodej-pozemku-v-ku-stary-ples-2.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=15.975972&y=50.339252&z=17&source=coor&id=15.975972,50.339252",
+        "link": "https://reality.bazos.cz/inzerat/227163364/prodej-pozemku-v-ku-stary-ples-2.php",
+        "verdict": "secondary",
+        "suitability_tier": "secondary",
+        "pin_color": "#f9a825",
+        "marker-color": "#f9a825",
+        "flags": [
+          "SECONDARY_ONLY",
+          "LIKELY_NONBUILDABLE"
+        ],
+        "druh_pozemku": "lesní pozemek"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.974943,
+          50.339642
+        ]
+      },
+      "properties": {
+        "title": "Prodej lesního pozemku v k.ú. Starý Ples (1): 205 000",
+        "price": 205000,
+        "price_label": "205 000 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/227163362/prodej-lesniho-pozemku-v-ku-stary-ples-1.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=15.974943&y=50.339642&z=17&source=coor&id=15.974943,50.339642",
+        "link": "https://reality.bazos.cz/inzerat/227163362/prodej-lesniho-pozemku-v-ku-stary-ples-1.php",
+        "verdict": "secondary",
+        "suitability_tier": "secondary",
+        "pin_color": "#f9a825",
+        "marker-color": "#f9a825",
+        "flags": [
+          "SECONDARY_ONLY",
+          "LIKELY_NONBUILDABLE"
+        ],
+        "druh_pozemku": "lesní pozemek"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.058448,
+          50.769996
+        ]
+      },
+      "properties": {
+        "title": "Prodej zahrady 218 m² — Liberec, Liberecký kraj",
+        "price": 163500,
+        "price_label": "163 500 Kč",
+        "source": "sreality",
+        "guid": "sreality:3769589836",
+        "mapy_url": "https://mapy.cz/zakladni?x=15.058448&y=50.769996&z=17&source=coor&id=15.058448,50.769996",
+        "link": "https://www.sreality.cz/detail/prodej/pozemek/zahrada/liberec-liberec-/3769589836",
+        "verdict": "primary_candidate",
+        "suitability_tier": "primary_candidate",
+        "pin_color": "#2e7d32",
+        "marker-color": "#2e7d32",
+        "flags": [
+          "RADON_HIGH",
+          "PLACEHOLDER_PIN",
+          "SMALL_PLOT"
+        ],
+        "druh_pozemku": "zastavěná plocha a nádvoří"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.058448,
+          50.769996
+        ]
+      },
+      "properties": {
+        "title": "Prodej louky 218 m² — Liberec, Liberecký kraj",
+        "price": 163500,
+        "price_label": "163 500 Kč",
+        "source": "sreality",
+        "guid": "sreality:2544853068",
+        "mapy_url": "https://mapy.cz/zakladni?x=15.058448&y=50.769996&z=17&source=coor&id=15.058448,50.769996",
+        "link": "https://www.sreality.cz/detail/prodej/pozemek/louka/liberec-liberec-/2544853068"
       }
     }
   ]

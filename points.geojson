@@ -41026,8 +41026,8 @@
       },
       "properties": {
         "title": "Prodej lesa 2404 m² — Hrabyně, Opava, Moravskoslezský kraj",
-        "price": 189000,
-        "price_label": "189 000 Kč",
+        "price": 125000,
+        "price_label": "125 000 Kč",
         "source": "sreality",
         "guid": "sreality:2081275980",
         "mapy_url": "https://mapy.cz/zakladni?x=18.054825&y=49.882488&z=17&source=coor&id=18.054825,49.882488",
@@ -97570,6 +97570,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.815763,
+          50.187588
+        ]
+      },
+      "properties": {
+        "title": "Prodej chaty 9 m², pozemek 500 m² — Hradec Králové – Pražské Předměstí, Královéhradecký kraj",
+        "price": 490000,
+        "price_label": "490 000 Kč",
+        "source": "chata",
+        "guid": "chata:35979340",
+        "mapy_url": "https://mapy.cz/zakladni?x=15.815763&y=50.187588&z=17&source=coor&id=15.815763,50.187588",
+        "link": "https://www.sreality.cz/detail/prodej/dum/chata/hradec-kralove-prazske-predmesti-/35979340",
+        "verdict": "avoid",
+        "suitability_tier": "avoid",
+        "pin_color": "#c62828",
+        "marker-color": "#c62828",
+        "flags": [
+          "FLOOD_HAZARD",
+          "ZPF_SOIL",
+          "AVOID",
+          "LOW_CONFIDENCE_LOCATION",
+          "CO_OWNERSHIP",
+          "SMALL_PLOT"
+        ],
+        "druh_pozemku": "vodní plocha"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.586094,
           49.748988
         ]
@@ -119610,176 +119642,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.423692,
-          49.14221
-        ]
-      },
-      "properties": {
-        "title": "Prodej lesního pozemku k.ú. Kostelní Myslová (4): 63 000",
-        "price": 63000,
-        "price_label": "63 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/226701683/prodej-lesniho-pozemku-ku-kostelni-myslova-4.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=15.423692&y=49.14221&z=17&source=coor&id=15.423692,49.14221",
-        "link": "https://reality.bazos.cz/inzerat/226701683/prodej-lesniho-pozemku-ku-kostelni-myslova-4.php",
-        "verdict": "secondary",
-        "suitability_tier": "secondary",
-        "pin_color": "#f9a825",
-        "marker-color": "#f9a825",
-        "flags": [
-          "SECONDARY_ONLY",
-          "LIKELY_NONBUILDABLE"
-        ],
-        "druh_pozemku": "lesní pozemek"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.403001,
-          49.152531
-        ]
-      },
-      "properties": {
-        "title": "Prodej lesního pozemku k.ú. Kostelní Myslová (3): 308 000",
-        "price": 308000,
-        "price_label": "308 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/226701679/prodej-lesniho-pozemku-ku-kostelni-myslova-3.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=15.403001&y=49.152531&z=17&source=coor&id=15.403001,49.152531",
-        "link": "https://reality.bazos.cz/inzerat/226701679/prodej-lesniho-pozemku-ku-kostelni-myslova-3.php",
-        "verdict": "secondary",
-        "suitability_tier": "secondary",
-        "pin_color": "#f9a825",
-        "marker-color": "#f9a825",
-        "flags": [
-          "RADON_HIGH",
-          "SECONDARY_ONLY",
-          "LIKELY_NONBUILDABLE"
-        ],
-        "druh_pozemku": "lesní pozemek"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.421837,
-          49.144698
-        ]
-      },
-      "properties": {
-        "title": "Prodej lesních pozemků k.ú. Kostelní Myslová (1): 279 000",
-        "price": 279000,
-        "price_label": "279 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/226701509/prodej-lesnich-pozemku-ku-kostelni-myslova-1.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=15.421837&y=49.144698&z=17&source=coor&id=15.421837,49.144698",
-        "link": "https://reality.bazos.cz/inzerat/226701509/prodej-lesnich-pozemku-ku-kostelni-myslova-1.php",
-        "verdict": "secondary",
-        "suitability_tier": "secondary",
-        "pin_color": "#f9a825",
-        "marker-color": "#f9a825",
-        "flags": [
-          "ZPF_SOIL",
-          "SECONDARY_ONLY",
-          "LIKELY_NONBUILDABLE"
-        ],
-        "druh_pozemku": "lesní pozemek"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.428886,
-          49.147806
-        ]
-      },
-      "properties": {
-        "title": "Prodej lesa 2091 m² — Kostelní Myslová, Jihlava, Kraj Vysočina",
-        "price": 63000,
-        "price_label": "63 000 Kč",
-        "source": "sreality",
-        "guid": "sreality:2755096652",
-        "mapy_url": "https://mapy.cz/zakladni?x=15.428886&y=49.147806&z=17&source=coor&id=15.428886,49.147806",
-        "link": "https://www.sreality.cz/detail/prodej/pozemek/les/kostelni-myslova-kostelni-myslova-/2755096652",
-        "verdict": "primary_candidate",
-        "suitability_tier": "primary_candidate",
-        "pin_color": "#2e7d32",
-        "marker-color": "#2e7d32",
-        "flags": [
-          "ZPF_SOIL",
-          "PLACEHOLDER_PIN"
-        ],
-        "druh_pozemku": "zahrada"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.428886,
-          49.147806
-        ]
-      },
-      "properties": {
-        "title": "Prodej lesa 7680 m² — Kostelní Myslová, Jihlava, Kraj Vysočina",
-        "price": 308000,
-        "price_label": "308 000 Kč",
-        "source": "sreality",
-        "guid": "sreality:3291967564",
-        "mapy_url": "https://mapy.cz/zakladni?x=15.428886&y=49.147806&z=17&source=coor&id=15.428886,49.147806",
-        "link": "https://www.sreality.cz/detail/prodej/pozemek/les/kostelni-myslova-kostelni-myslova-/3291967564",
-        "verdict": "primary_candidate",
-        "suitability_tier": "primary_candidate",
-        "pin_color": "#2e7d32",
-        "marker-color": "#2e7d32",
-        "flags": [
-          "ZPF_SOIL",
-          "PLACEHOLDER_PIN"
-        ],
-        "druh_pozemku": "zahrada"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.428886,
-          49.147806
-        ]
-      },
-      "properties": {
-        "title": "Prodej lesa 8103 m² — Kostelní Myslová, Jihlava, Kraj Vysočina",
-        "price": 279000,
-        "price_label": "279 000 Kč",
-        "source": "sreality",
-        "guid": "sreality:992440396",
-        "mapy_url": "https://mapy.cz/zakladni?x=15.428886&y=49.147806&z=17&source=coor&id=15.428886,49.147806",
-        "link": "https://www.sreality.cz/detail/prodej/pozemek/les/kostelni-myslova-kostelni-myslova-/992440396",
-        "verdict": "primary_candidate",
-        "suitability_tier": "primary_candidate",
-        "pin_color": "#2e7d32",
-        "marker-color": "#2e7d32",
-        "flags": [
-          "ZPF_SOIL",
-          "PLACEHOLDER_PIN"
-        ],
-        "druh_pozemku": "zahrada"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           14.9294,
           50.5031
         ]
@@ -119822,63 +119684,6 @@
           "SMALL_PLOT"
         ],
         "druh_pozemku": "trvalý travní porost"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.69181,
-          50.22058
-        ]
-      },
-      "properties": {
-        "title": "Prodej lesního pozemku k.ú. Kounov u Rakovníka: 28 000",
-        "price": 28000,
-        "price_label": "28 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/226702949/prodej-lesniho-pozemku-ku-kounov-u-rakovnika.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=13.69181&y=50.22058&z=17&source=coor&id=13.69181,50.22058",
-        "link": "https://reality.bazos.cz/inzerat/226702949/prodej-lesniho-pozemku-ku-kounov-u-rakovnika.php",
-        "verdict": "secondary",
-        "suitability_tier": "secondary",
-        "pin_color": "#f9a825",
-        "marker-color": "#f9a825",
-        "flags": [
-          "SECONDARY_ONLY",
-          "LIKELY_NONBUILDABLE",
-          "CO_OWNERSHIP"
-        ],
-        "druh_pozemku": "lesní pozemek"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.725648,
-          50.288411
-        ]
-      },
-      "properties": {
-        "title": "Prodej pozemků k.ú. Mečeříž: 227 000",
-        "price": 227000,
-        "price_label": "227 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/226703079/prodej-pozemku-ku-meceriz.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=14.725648&y=50.288411&z=17&source=coor&id=14.725648,50.288411",
-        "link": "https://reality.bazos.cz/inzerat/226703079/prodej-pozemku-ku-meceriz.php",
-        "verdict": "primary_conditional",
-        "suitability_tier": "primary_conditional",
-        "pin_color": "#1565c0",
-        "marker-color": "#1565c0",
-        "flags": [
-          "LIKELY_NONBUILDABLE",
-          "CO_OWNERSHIP"
-        ],
-        "druh_pozemku": "orná půda"
       }
     },
     {
@@ -142822,6 +142627,340 @@
           "SMALL_PLOT"
         ],
         "druh_pozemku": "ostatní plocha"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.24551,
+          49.650156
+        ]
+      },
+      "properties": {
+        "title": "Prodej pozemku 1747 m² — Štarnov - Štarnov, Olomoucký kraj",
+        "price": 97850,
+        "price_label": "97 850 Kč",
+        "source": "bezrealitky",
+        "guid": "bezrealitky:1095710",
+        "mapy_url": "https://mapy.cz/zakladni?x=17.24551&y=49.650156&z=17&source=coor&id=17.24551,49.650156",
+        "link": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1095710-nabidka-prodej-pozemku-starnov",
+        "verdict": "primary_conditional",
+        "suitability_tier": "primary_conditional",
+        "pin_color": "#1565c0",
+        "marker-color": "#1565c0",
+        "flags": [
+          "ZPF_SOIL",
+          "CO_OWNERSHIP",
+          "LIKELY_NONBUILDABLE",
+          "ENCUMBRANCE"
+        ],
+        "druh_pozemku": "orná půda"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.065751,
+          49.920891
+        ]
+      },
+      "properties": {
+        "title": "Prodej lesa 2580 m² — Koněprusy, Beroun, Středočeský kraj",
+        "price": 116100,
+        "price_label": "116 100 Kč",
+        "source": "sreality",
+        "guid": "sreality:302866508",
+        "mapy_url": "https://mapy.cz/zakladni?x=14.065751&y=49.920891&z=17&source=coor&id=14.065751,49.920891",
+        "link": "https://www.sreality.cz/detail/prodej/pozemek/les/koneprusy-koneprusy-/302866508",
+        "verdict": "primary_candidate",
+        "suitability_tier": "primary_candidate",
+        "pin_color": "#2e7d32",
+        "marker-color": "#2e7d32",
+        "flags": [
+          "PROTECTED_AREA",
+          "LOW_CONFIDENCE_LOCATION",
+          "PIN_HIT_COMMON_LAND",
+          "LIKELY_NONBUILDABLE"
+        ],
+        "druh_pozemku": "ostatní plocha"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.11611,
+          48.99972
+        ]
+      },
+      "properties": {
+        "title": "Prodej pozemku 517 m² — Nová Bystřice, Jindřichův Hradec, Jihočeský kraj",
+        "price": 199000,
+        "price_label": "199 000 Kč",
+        "source": "sreality",
+        "guid": "sreality:2498584652",
+        "mapy_url": "https://mapy.cz/zakladni?x=15.11611&y=48.99972&z=17&source=coor&id=15.11611,48.99972",
+        "link": "https://www.sreality.cz/detail/prodej/pozemek/ostatni-pozemky/nova-bystrice-nova-bystrice-/2498584652",
+        "verdict": "primary_candidate",
+        "suitability_tier": "primary_candidate",
+        "pin_color": "#2e7d32",
+        "marker-color": "#2e7d32",
+        "flags": [
+          "RADON_HIGH",
+          "LOW_CONFIDENCE_LOCATION",
+          "PIN_HIT_COMMON_LAND",
+          "LIKELY_NONBUILDABLE",
+          "SMALL_PLOT"
+        ],
+        "druh_pozemku": "ostatní plocha"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.161644,
+          50.38349
+        ]
+      },
+      "properties": {
+        "title": "Prodej zahrady 342 m² Bačalky: Nabídněte",
+        "price": null,
+        "price_label": null,
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/227240698/prodej-zahrady-342-m-bacalky.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=15.161644&y=50.38349&z=17&source=coor&id=15.161644,50.38349",
+        "link": "https://reality.bazos.cz/inzerat/227240698/prodej-zahrady-342-m-bacalky.php",
+        "verdict": "primary_candidate",
+        "suitability_tier": "primary_candidate",
+        "pin_color": "#2e7d32",
+        "marker-color": "#2e7d32",
+        "flags": [
+          "SMALL_PLOT"
+        ],
+        "druh_pozemku": "zahrada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.84179,
+          50.297738
+        ]
+      },
+      "properties": {
+        "title": "Prodej pole 3947 m² — Benátky nad Jizerou, Mladá Boleslav, Středočeský kraj",
+        "price": 299000,
+        "price_label": "299 000 Kč",
+        "source": "sreality",
+        "guid": "sreality:821911628",
+        "mapy_url": "https://mapy.cz/zakladni?x=14.84179&y=50.297738&z=17&source=coor&id=14.84179,50.297738",
+        "link": "https://www.sreality.cz/detail/prodej/pozemek/pole/benatky-nad-jizerou-benatky-nad-jizerou-/821911628"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.305838,
+          49.517225
+        ]
+      },
+      "properties": {
+        "title": "Prodej pozemku 2322 m² — Borovy - Borovy, Plzeňský kraj",
+        "price": 89000,
+        "price_label": "89 000 Kč",
+        "source": "bezrealitky",
+        "guid": "bezrealitky:1095732",
+        "mapy_url": "https://mapy.cz/zakladni?x=13.305838&y=49.517225&z=17&source=coor&id=13.305838,49.517225",
+        "link": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1095732-nabidka-prodej-pozemku-borovy",
+        "verdict": "primary_conditional",
+        "suitability_tier": "primary_conditional",
+        "pin_color": "#1565c0",
+        "marker-color": "#1565c0",
+        "flags": [
+          "ZPF_SOIL",
+          "LIKELY_NONBUILDABLE",
+          "ENCUMBRANCE"
+        ],
+        "druh_pozemku": "trvalý travní porost"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.84179,
+          50.297738
+        ]
+      },
+      "properties": {
+        "title": "Prodej pozemku 3947 m² — Benátky nad Jizerou - Nové Benátky, Středočeský kraj",
+        "price": 299000,
+        "price_label": "299 000 Kč",
+        "source": "bezrealitky",
+        "guid": "bezrealitky:1095730",
+        "mapy_url": "https://mapy.cz/zakladni?x=14.84179&y=50.297738&z=17&source=coor&id=14.84179,50.297738",
+        "link": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1095730-nabidka-prodej-pozemku-benatky-nad-jizerou",
+        "verdict": "primary_conditional",
+        "suitability_tier": "primary_conditional",
+        "pin_color": "#1565c0",
+        "marker-color": "#1565c0",
+        "flags": [
+          "FLOOD_HAZARD",
+          "ZPF_SOIL",
+          "PLACEHOLDER_PIN",
+          "LIKELY_NONBUILDABLE",
+          "ENCUMBRANCE"
+        ],
+        "druh_pozemku": "orná půda"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.996526,
+          50.313828
+        ]
+      },
+      "properties": {
+        "title": "Prodej pozemku 3799 m² — Chudíř - Chudíř, Středočeský kraj",
+        "price": 169000,
+        "price_label": "169 000 Kč",
+        "source": "bezrealitky",
+        "guid": "bezrealitky:1095729",
+        "mapy_url": "https://mapy.cz/zakladni?x=14.996526&y=50.313828&z=17&source=coor&id=14.996526,50.313828",
+        "link": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1095729-nabidka-prodej-pozemku-chudir",
+        "verdict": "primary_conditional",
+        "suitability_tier": "primary_conditional",
+        "pin_color": "#1565c0",
+        "marker-color": "#1565c0",
+        "flags": [
+          "ZPF_SOIL",
+          "LOW_CONFIDENCE_LOCATION",
+          "LIKELY_NONBUILDABLE",
+          "CO_OWNERSHIP",
+          "ENCUMBRANCE"
+        ],
+        "druh_pozemku": "orná půda"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.3502,
+          50.514889
+        ]
+      },
+      "properties": {
+        "title": "Prodej pozemku 2869 m² — Lomnice nad Popelkou - Košov, Liberecký kraj",
+        "price": 69000,
+        "price_label": "69 000 Kč",
+        "source": "bezrealitky",
+        "guid": "bezrealitky:1095728",
+        "mapy_url": "https://mapy.cz/zakladni?x=15.3502&y=50.514889&z=17&source=coor&id=15.3502,50.514889",
+        "link": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1095728-nabidka-prodej-pozemku-lomnice-nad-popelkou",
+        "verdict": "primary_conditional",
+        "suitability_tier": "primary_conditional",
+        "pin_color": "#1565c0",
+        "marker-color": "#1565c0",
+        "flags": [
+          "ZPF_SOIL",
+          "LOW_CONFIDENCE_LOCATION",
+          "LIKELY_NONBUILDABLE",
+          "CO_OWNERSHIP",
+          "ENCUMBRANCE"
+        ],
+        "druh_pozemku": "trvalý travní porost"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.305838,
+          49.517225
+        ]
+      },
+      "properties": {
+        "title": "Prodej louky 2322 m² — Borovy, Plzeň-jih, Plzeňský kraj",
+        "price": 89000,
+        "price_label": "89 000 Kč",
+        "source": "sreality",
+        "guid": "sreality:3976028236",
+        "mapy_url": "https://mapy.cz/zakladni?x=13.305838&y=49.517225&z=17&source=coor&id=13.305838,49.517225",
+        "link": "https://www.sreality.cz/detail/prodej/pozemek/louka/borovy-borovy-/3976028236"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.91759,
+          48.94332
+        ]
+      },
+      "properties": {
+        "title": "Dražba: Další dražba pozemků, obec Kobylí — vyvolávací 357500 Kč (odhad 715000 Kč), koná se 2026-12-03",
+        "price": 357500,
+        "price_label": "357 500 Kč",
+        "source": "portaldrazeb",
+        "guid": "portaldrazeb:006ex917-25-121-2ygp3",
+        "mapy_url": "https://mapy.cz/zakladni?x=16.91759&y=48.94332&z=17&source=coor&id=16.91759,48.94332",
+        "link": "https://www.portaldrazeb.cz/drazba/006ex917-25-121-2ygp3",
+        "verdict": "unknown",
+        "suitability_tier": "unknown",
+        "pin_color": "#757575",
+        "marker-color": "#757575",
+        "flags": [
+          "LIKELY_NONBUILDABLE"
+        ],
+        "druh_pozemku": "ovocný sad"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.818984,
+          49.970036
+        ]
+      },
+      "properties": {
+        "title": "Dražba: Elektronická dražba podílu id. 1/2 na lesních pozemcích v obci Horní Studénky — vyvolávací 78000 Kč (odhad 117000 Kč), koná se 2026-12-03",
+        "price": 78000,
+        "price_label": "78 000 Kč",
+        "source": "portaldrazeb",
+        "guid": "portaldrazeb:167ex3263-17-3563-xywl9",
+        "mapy_url": "https://mapy.cz/zakladni?x=16.818984&y=49.970036&z=17&source=coor&id=16.818984,49.970036",
+        "link": "https://www.portaldrazeb.cz/drazba/167ex3263-17-3563-xywl9",
+        "verdict": "secondary",
+        "suitability_tier": "secondary",
+        "pin_color": "#f9a825",
+        "marker-color": "#f9a825",
+        "flags": [
+          "SECONDARY_ONLY",
+          "CO_OWNERSHIP",
+          "LIKELY_NONBUILDABLE"
+        ],
+        "druh_pozemku": "lesní pozemek"
       }
     }
   ]

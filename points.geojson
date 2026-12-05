@@ -18615,8 +18615,8 @@
       },
       "properties": {
         "title": "Prodej pozemku 2594 m² — Korytná - Korytná, Zlínský kraj",
-        "price": 115000,
-        "price_label": "115 000 Kč",
+        "price": 100000,
+        "price_label": "100 000 Kč",
         "source": "bezrealitky",
         "guid": "bezrealitky:1003147",
         "mapy_url": "https://mapy.cz/zakladni?x=17.666967&y=48.921592&z=17&source=coor&id=17.666967,48.921592",
@@ -44645,34 +44645,6 @@
           "LOW_CONFIDENCE_LOCATION"
         ],
         "druh_pozemku": "zastavěná plocha a nádvoří"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.567482,
-          48.819277
-        ]
-      },
-      "properties": {
-        "title": "Prodej rodinného domu 25 m², pozemek 0 m² — Březí, Břeclav, Jihomoravský kraj",
-        "price": 1250000,
-        "price_label": "1 250 000 Kč",
-        "source": "house",
-        "guid": "house:3868704844",
-        "mapy_url": "https://mapy.cz/zakladni?x=16.567482&y=48.819277&z=17&source=coor&id=16.567482,48.819277",
-        "link": "https://www.sreality.cz/detail/prodej/dum/rodinny/brezi-brezi-/3868704844",
-        "verdict": "primary_candidate",
-        "suitability_tier": "primary_candidate",
-        "pin_color": "#2e7d32",
-        "marker-color": "#2e7d32",
-        "flags": [
-          "ZPF_SOIL",
-          "PIN_HIT_COMMON_LAND"
-        ],
-        "druh_pozemku": "ostatní plocha"
       }
     },
     {
@@ -82789,53 +82761,6 @@
           "LIKELY_NONBUILDABLE"
         ],
         "druh_pozemku": "orná půda"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          17.693697,
-          49.118702
-        ]
-      },
-      "properties": {
-        "title": "Prodej louky 10348 m² — Hřivínův Újezd, Zlín, Zlínský kraj",
-        "price": 330000,
-        "price_label": "330 000 Kč",
-        "source": "sreality",
-        "guid": "sreality:2230517836",
-        "mapy_url": "https://mapy.cz/zakladni?x=17.693697&y=49.118702&z=17&source=coor&id=17.693697,49.118702",
-        "link": "https://www.sreality.cz/detail/prodej/pozemek/louka/hrivinuv-ujezd-hrivinuv-ujezd-/2230517836"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          17.693697,
-          49.118702
-        ]
-      },
-      "properties": {
-        "title": "Prodej pozemku 10348 m² — Hřivínův Újezd - Hřivínův Újezd, Zlínský kraj",
-        "price": 330000,
-        "price_label": "330 000 Kč",
-        "source": "bezrealitky",
-        "guid": "bezrealitky:1083496",
-        "mapy_url": "https://mapy.cz/zakladni?x=17.693697&y=49.118702&z=17&source=coor&id=17.693697,49.118702",
-        "link": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1083496-nabidka-prodej-pozemku-hrivinuv-ujezd",
-        "verdict": "primary_conditional",
-        "suitability_tier": "primary_conditional",
-        "pin_color": "#1565c0",
-        "marker-color": "#1565c0",
-        "flags": [
-          "PLACEHOLDER_PIN",
-          "LIKELY_NONBUILDABLE"
-        ],
-        "druh_pozemku": "trvalý travní porost"
       }
     },
     {
@@ -141135,6 +141060,209 @@
           "SMALL_PLOT"
         ],
         "druh_pozemku": "ostatní plocha"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.027311,
+          49.147462
+        ]
+      },
+      "properties": {
+        "title": "Les 3 027 m²: 101 507",
+        "price": 101507,
+        "price_label": "101 507 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/227341660/les-3-027-m.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=17.027311&y=49.147462&z=17&source=coor&id=17.027311,49.147462",
+        "link": "https://reality.bazos.cz/inzerat/227341660/les-3-027-m.php",
+        "verdict": "primary_conditional",
+        "suitability_tier": "primary_conditional",
+        "pin_color": "#1565c0",
+        "marker-color": "#1565c0",
+        "flags": [
+          "LIKELY_NONBUILDABLE"
+        ],
+        "druh_pozemku": "trvalý travní porost"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.948069,
+          50.590534
+        ]
+      },
+      "properties": {
+        "title": "Les 8 205 m², Podíl 61 % o výměře 5 014 m²: 128 404",
+        "price": 128404,
+        "price_label": "128 404 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/227341941/les-8-205-m-podil-61-o-vymere-5-014-m.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=15.948069&y=50.590534&z=17&source=coor&id=15.948069,50.590534",
+        "link": "https://reality.bazos.cz/inzerat/227341941/les-8-205-m-podil-61-o-vymere-5-014-m.php",
+        "verdict": "secondary",
+        "suitability_tier": "secondary",
+        "pin_color": "#f9a825",
+        "marker-color": "#f9a825",
+        "flags": [
+          "ZPF_SOIL",
+          "SECONDARY_ONLY",
+          "CO_OWNERSHIP",
+          "LIKELY_NONBUILDABLE"
+        ],
+        "druh_pozemku": "lesní pozemek"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.627006,
+          50.067806
+        ]
+      },
+      "properties": {
+        "title": "Les 7 976 m², Podíl 50 % o výměře 3 988 m²: 54 739",
+        "price": 54739,
+        "price_label": "54 739 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/227341913/les-7-976-m-podil-50-o-vymere-3-988-m.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=15.627006&y=50.067806&z=17&source=coor&id=15.627006,50.067806",
+        "link": "https://reality.bazos.cz/inzerat/227341913/les-7-976-m-podil-50-o-vymere-3-988-m.php",
+        "verdict": "avoid",
+        "suitability_tier": "avoid",
+        "pin_color": "#c62828",
+        "marker-color": "#c62828",
+        "flags": [
+          "NARROW_PLOT",
+          "AVOID",
+          "CO_OWNERSHIP"
+        ],
+        "druh_pozemku": "vodní plocha"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.394158,
+          50.010928
+        ]
+      },
+      "properties": {
+        "title": "Spekulační - komerční a ostatní 898 m², Podíl 22 % o výměře: 211 849",
+        "price": 211849,
+        "price_label": "211 849 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/227341886/spekulacni-komercni-a-ostatni-898-m-podil-22-o-vymere.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=14.394158&y=50.010928&z=17&source=coor&id=14.394158,50.010928",
+        "link": "https://reality.bazos.cz/inzerat/227341886/spekulacni-komercni-a-ostatni-898-m-podil-22-o-vymere.php",
+        "verdict": "primary_candidate",
+        "suitability_tier": "primary_candidate",
+        "pin_color": "#2e7d32",
+        "marker-color": "#2e7d32",
+        "flags": [
+          "FLOOD_HAZARD",
+          "ZPF_SOIL",
+          "CO_OWNERSHIP",
+          "SMALL_PLOT"
+        ],
+        "druh_pozemku": "ostatní plocha"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.621421,
+          49.626186
+        ]
+      },
+      "properties": {
+        "title": "Stavební - bydlení 550 m², Podíl 50 % o výměře 275 m²: 61 526",
+        "price": 61526,
+        "price_label": "61 526 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/227341779/stavebni-bydleni-550-m-podil-50-o-vymere-275-m.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=17.621421&y=49.626186&z=17&source=coor&id=17.621421,49.626186",
+        "link": "https://reality.bazos.cz/inzerat/227341779/stavebni-bydleni-550-m-podil-50-o-vymere-275-m.php",
+        "verdict": "primary_candidate",
+        "suitability_tier": "primary_candidate",
+        "pin_color": "#2e7d32",
+        "marker-color": "#2e7d32",
+        "flags": [
+          "CO_OWNERSHIP",
+          "LIKELY_NONBUILDABLE",
+          "SMALL_PLOT"
+        ],
+        "druh_pozemku": "zahrada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.828304,
+          49.30707
+        ]
+      },
+      "properties": {
+        "title": "Stavební - bydlení 801 m²: 320 400",
+        "price": 320400,
+        "price_label": "320 400 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/227341708/stavebni-bydleni-801-m.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=17.828304&y=49.30707&z=17&source=coor&id=17.828304,49.30707",
+        "link": "https://reality.bazos.cz/inzerat/227341708/stavebni-bydleni-801-m.php",
+        "verdict": "primary_conditional",
+        "suitability_tier": "primary_conditional",
+        "pin_color": "#1565c0",
+        "marker-color": "#1565c0",
+        "flags": [
+          "SMALL_PLOT"
+        ],
+        "druh_pozemku": "trvalý travní porost"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.755151,
+          49.16521
+        ]
+      },
+      "properties": {
+        "title": "Les 7 761 m², Podíl 50 % o výměře 3 881 m²: 45 782",
+        "price": 45782,
+        "price_label": "45 782 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/227341670/les-7-761-m-podil-50-o-vymere-3-881-m.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=14.755151&y=49.16521&z=17&source=coor&id=14.755151,49.16521",
+        "link": "https://reality.bazos.cz/inzerat/227341670/les-7-761-m-podil-50-o-vymere-3-881-m.php",
+        "verdict": "secondary",
+        "suitability_tier": "secondary",
+        "pin_color": "#f9a825",
+        "marker-color": "#f9a825",
+        "flags": [
+          "NARROW_PLOT",
+          "PROTECTED_AREA",
+          "SECONDARY_ONLY",
+          "CO_OWNERSHIP",
+          "LIKELY_NONBUILDABLE"
+        ],
+        "druh_pozemku": "lesní pozemek"
       }
     }
   ]

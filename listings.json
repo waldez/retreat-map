@@ -1,19 +1,926 @@
 {
-  "generated_at": "2026-12-09T02:03:18.741922+00:00",
-  "count": 15380,
-  "noise_count": 8442,
+  "generated_at": "2026-12-09T05:08:36.481194+00:00",
+  "count": 15430,
+  "noise_count": 8478,
   "sources": {
-    "bazos": 9004,
+    "bazos": 9049,
     "bezrealitky": 943,
     "cevd": 9,
     "chata": 165,
-    "house": 1439,
+    "house": 1444,
     "portaldrazeb": 6,
     "spu": 1895,
     "sreality": 1903,
     "uzsvm": 16
   },
   "listings": [
+    {
+      "guid": "house:https://reality.bazos.cz/inzerat/227518230/prodej-rodinneho-domu-s-investicni-chatou.php",
+      "source": "house",
+      "title": "Prodej rodinného domu s investiční chatou: V textu",
+      "link": "https://reality.bazos.cz/inzerat/227518230/prodej-rodinneho-domu-s-investicni-chatou.php",
+      "locality": null,
+      "price_czk": null,
+      "price_per_m2": null,
+      "area_m2": null,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": true,
+      "first_seen": "2026-12-09T04:40:15.114234+00:00",
+      "noise_reasons": []
+    },
+    {
+      "guid": "house:https://reality.bazos.cz/inzerat/227518256/prodej-rodinneho-domu-117-m-pisek.php",
+      "source": "house",
+      "title": "Prodej rodinného domu, 117 m², Písek: 700 000",
+      "link": "https://reality.bazos.cz/inzerat/227518256/prodej-rodinneho-domu-117-m-pisek.php",
+      "locality": null,
+      "price_czk": 700000,
+      "price_per_m2": null,
+      "area_m2": 117,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": true,
+      "first_seen": "2026-12-09T04:40:15.103533+00:00",
+      "noise_reasons": []
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227518163/prodej-stavebniho-pozemku-5-182-m-benov.php",
+      "source": "bazos",
+      "title": "Prodej stavebního pozemku, 5 182 m²,  Beňov: 1 200",
+      "link": "https://reality.bazos.cz/inzerat/227518163/prodej-stavebniho-pozemku-5-182-m-benov.php",
+      "locality": null,
+      "price_czk": 1200,
+      "price_per_m2": null,
+      "area_m2": 5182,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-09T04:40:14.021411+00:00",
+      "noise_reasons": []
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227518377/zemedelska-puda-prodej-rokytnice-nad-rokytnou-trebic.php",
+      "source": "bazos",
+      "title": "Zemědělská půda, prodej, Rokytnice nad Rokytnou, Třebíč: 348 364",
+      "link": "https://reality.bazos.cz/inzerat/227518377/zemedelska-puda-prodej-rokytnice-nad-rokytnou-trebic.php",
+      "locality": null,
+      "price_czk": 348364,
+      "price_per_m2": null,
+      "area_m2": null,
+      "gps": null,
+      "parcel_ref": "k.ú. Rokytnice nad Rokytnou, p.č. 435/2",
+      "is_structure": false,
+      "first_seen": "2026-12-09T04:40:14.008886+00:00",
+      "noise_reasons": [
+        "zpf"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227518420/louka-prodej-rokytnice-nad-rokytnou-trebic.php",
+      "source": "bazos",
+      "title": "Louka, prodej, Rokytnice nad Rokytnou, Třebíč: 140 049",
+      "link": "https://reality.bazos.cz/inzerat/227518420/louka-prodej-rokytnice-nad-rokytnou-trebic.php",
+      "locality": null,
+      "price_czk": 140049,
+      "price_per_m2": null,
+      "area_m2": null,
+      "gps": null,
+      "parcel_ref": "k.ú. Rokytnice nad Rokytnou, p.č. 737/2",
+      "is_structure": false,
+      "first_seen": "2026-12-09T04:40:13.996204+00:00",
+      "noise_reasons": [
+        "zpf"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227518503/prodej-stavebniho-pozemku-2-000-m-s-vyhledem-na-beskydy.php",
+      "source": "bazos",
+      "title": "Prodej stavebního pozemku 2 000 m² s výhledem na Beskydy: 2 550",
+      "link": "https://reality.bazos.cz/inzerat/227518503/prodej-stavebniho-pozemku-2-000-m-s-vyhledem-na-beskydy.php",
+      "locality": null,
+      "price_czk": 2550,
+      "price_per_m2": null,
+      "area_m2": 2000,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-09T04:40:13.984470+00:00",
+      "noise_reasons": []
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227518626/prodej-trvaleho-travniho-porostu-9554-m-vojetin.php",
+      "source": "bazos",
+      "title": "Prodej trvalého travního porostu, 9554 m², Vojetín: 382 160",
+      "link": "https://reality.bazos.cz/inzerat/227518626/prodej-trvaleho-travniho-porostu-9554-m-vojetin.php",
+      "locality": null,
+      "price_czk": 382160,
+      "price_per_m2": null,
+      "area_m2": 9554,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-09T04:40:13.973173+00:00",
+      "noise_reasons": []
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227518630/prodej-lesa-1-625-m-svojsin.php",
+      "source": "bazos",
+      "title": "Prodej lesa, 1 625 m², Svojšín: 56 875",
+      "link": "https://reality.bazos.cz/inzerat/227518630/prodej-lesa-1-625-m-svojsin.php",
+      "locality": null,
+      "price_czk": 56875,
+      "price_per_m2": null,
+      "area_m2": 1625,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-09T04:40:13.962032+00:00",
+      "noise_reasons": []
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227518632/prodej-pozemku-999-m-lesna.php",
+      "source": "bazos",
+      "title": "Prodej pozemku, 999 m², Lesná: 39 960",
+      "link": "https://reality.bazos.cz/inzerat/227518632/prodej-pozemku-999-m-lesna.php",
+      "locality": null,
+      "price_czk": 39960,
+      "price_per_m2": null,
+      "area_m2": 999,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-09T04:40:13.898081+00:00",
+      "noise_reasons": []
+    },
+    {
+      "guid": "house:https://reality.bazos.cz/inzerat/227517868/prodej-domu-4kk-po-rekonstrukci-kunovice.php",
+      "source": "house",
+      "title": "Prodej domu 4+kk po rekonstrukci - Kunovice: V textu",
+      "link": "https://reality.bazos.cz/inzerat/227517868/prodej-domu-4kk-po-rekonstrukci-kunovice.php",
+      "locality": null,
+      "price_czk": null,
+      "price_per_m2": null,
+      "area_m2": null,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": true,
+      "first_seen": "2026-12-09T04:20:13.016656+00:00",
+      "noise_reasons": []
+    },
+    {
+      "guid": "house:https://reality.bazos.cz/inzerat/227517740/prodej-domu-spanelsko-mar-de-pulpi-50-m2-bez-provize-rk.php",
+      "source": "house",
+      "title": "Prodej domu Španělsko, Mar de Pulpí, 50 m2 BEZ PROVIZE RK: V textu",
+      "link": "https://reality.bazos.cz/inzerat/227517740/prodej-domu-spanelsko-mar-de-pulpi-50-m2-bez-provize-rk.php",
+      "locality": null,
+      "price_czk": null,
+      "price_per_m2": null,
+      "area_m2": 50,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": true,
+      "first_seen": "2026-12-09T04:00:15.725981+00:00",
+      "noise_reasons": []
+    },
+    {
+      "guid": "house:https://reality.bazos.cz/inzerat/227517742/prodej-historicke-vily-salzburg-rakousko-245-m2.php",
+      "source": "house",
+      "title": "Prodej historické vily Salzburg, Rakousko, 245 m2: V textu",
+      "link": "https://reality.bazos.cz/inzerat/227517742/prodej-historicke-vily-salzburg-rakousko-245-m2.php",
+      "locality": null,
+      "price_czk": null,
+      "price_per_m2": null,
+      "area_m2": 245,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": true,
+      "first_seen": "2026-12-09T04:00:15.712606+00:00",
+      "noise_reasons": []
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517359/les-2-114-m-podil-75-o-vymere-1-586-m.php",
+      "source": "bazos",
+      "title": "Les 2 114 m², Podíl 75 % o výměře 1 586 m²: 51 062",
+      "link": "https://reality.bazos.cz/inzerat/227517359/les-2-114-m-podil-75-o-vymere-1-586-m.php",
+      "locality": null,
+      "price_czk": 51062,
+      "price_per_m2": null,
+      "area_m2": 2114,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:40:16.247845+00:00",
+      "noise_reasons": [
+        "co_ownership"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517363/pole-6-133-m-podil-10-o-vymere-613-m.php",
+      "source": "bazos",
+      "title": "Pole 6 133 m², Podíl 10 % o výměře 613 m²: 29 398",
+      "link": "https://reality.bazos.cz/inzerat/227517363/pole-6-133-m-podil-10-o-vymere-613-m.php",
+      "locality": null,
+      "price_czk": 29398,
+      "price_per_m2": null,
+      "area_m2": 6133,
+      "gps": null,
+      "parcel_ref": "k.ú. Nasavrky u Golčova Jeníkova, p.č. 421/51",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:40:16.230431+00:00",
+      "noise_reasons": [
+        "co_ownership",
+        "zpf"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517384/pole-2-301-m-podil-59-o-vymere-1-344-m.php",
+      "source": "bazos",
+      "title": "Pole 2 301 m², Podíl 59 % o výměře 1 344 m²: 66 593",
+      "link": "https://reality.bazos.cz/inzerat/227517384/pole-2-301-m-podil-59-o-vymere-1-344-m.php",
+      "locality": null,
+      "price_czk": 66593,
+      "price_per_m2": null,
+      "area_m2": 2301,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:40:16.217294+00:00",
+      "noise_reasons": [
+        "co_ownership",
+        "zpf"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517385/spekulacni-komercni-a-ostatni-1-041-m-podil-17-o-vymer.php",
+      "source": "bazos",
+      "title": "Spekulační - komerční a ostatní 1 041 m², Podíl 17 % o výměř: 12 849",
+      "link": "https://reality.bazos.cz/inzerat/227517385/spekulacni-komercni-a-ostatni-1-041-m-podil-17-o-vymer.php",
+      "locality": null,
+      "price_czk": 12849,
+      "price_per_m2": null,
+      "area_m2": 1041,
+      "gps": null,
+      "parcel_ref": "k.ú. Pudlov, p.č. 199",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:40:16.200263+00:00",
+      "noise_reasons": [
+        "co_ownership",
+        "speculative"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517386/les-3-907-m-podil-50-o-vymere-1-565-m.php",
+      "source": "bazos",
+      "title": "Les 3 907 m², Podíl 50 % o výměře 1 565 m²: 46 670",
+      "link": "https://reality.bazos.cz/inzerat/227517386/les-3-907-m-podil-50-o-vymere-1-565-m.php",
+      "locality": null,
+      "price_czk": 46670,
+      "price_per_m2": null,
+      "area_m2": 3907,
+      "gps": null,
+      "parcel_ref": "k.ú. Koukolná, p.č. 209",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:40:16.171498+00:00",
+      "noise_reasons": [
+        "co_ownership"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517387/les-16-178-m.php",
+      "source": "bazos",
+      "title": "Les 16 178 m²: 407 617",
+      "link": "https://reality.bazos.cz/inzerat/227517387/les-16-178-m.php",
+      "locality": null,
+      "price_czk": 407617,
+      "price_per_m2": null,
+      "area_m2": 16178,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:40:16.141736+00:00",
+      "noise_reasons": []
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517402/les-3-641-m-podil-50-o-vymere-1-821-m.php",
+      "source": "bazos",
+      "title": "Les 3 641 m², Podíl 50 % o výměře 1 821 m²: 32 769",
+      "link": "https://reality.bazos.cz/inzerat/227517402/les-3-641-m-podil-50-o-vymere-1-821-m.php",
+      "locality": null,
+      "price_czk": 32769,
+      "price_per_m2": null,
+      "area_m2": 3641,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:40:16.120085+00:00",
+      "noise_reasons": [
+        "co_ownership"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517405/les-17-375-m-podil-20-o-vymere-3-475-m.php",
+      "source": "bazos",
+      "title": "Les 17 375 m², Podíl 20 % o výměře 3 475 m²: 56 095",
+      "link": "https://reality.bazos.cz/inzerat/227517405/les-17-375-m-podil-20-o-vymere-3-475-m.php",
+      "locality": null,
+      "price_czk": 56095,
+      "price_per_m2": null,
+      "area_m2": 17375,
+      "gps": null,
+      "parcel_ref": "k.ú. Liptaň, p.č. 1229/2",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:40:16.099388+00:00",
+      "noise_reasons": [
+        "co_ownership"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517406/les-28-675-m-podil-8-o-vymere-2-390-m.php",
+      "source": "bazos",
+      "title": "Les 28 675 m², Podíl 8 % o výměře 2 390 m²: 48 775",
+      "link": "https://reality.bazos.cz/inzerat/227517406/les-28-675-m-podil-8-o-vymere-2-390-m.php",
+      "locality": null,
+      "price_czk": 48775,
+      "price_per_m2": null,
+      "area_m2": 28675,
+      "gps": null,
+      "parcel_ref": "k.ú. Kos, p.č. 1399/30",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:40:16.086750+00:00",
+      "noise_reasons": [
+        "co_ownership"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517407/pole-16-031-m-podil-17-o-vymere-2-213-m.php",
+      "source": "bazos",
+      "title": "Pole 16 031 m², Podíl 17 % o výměře 2 213 m²: 54 025",
+      "link": "https://reality.bazos.cz/inzerat/227517407/pole-16-031-m-podil-17-o-vymere-2-213-m.php",
+      "locality": null,
+      "price_czk": 54025,
+      "price_per_m2": null,
+      "area_m2": 16031,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:40:16.074822+00:00",
+      "noise_reasons": [
+        "co_ownership",
+        "zpf"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517433/stavebni-bydleni-3-008-m-podil-17-o-vymere-501-m.php",
+      "source": "bazos",
+      "title": "Stavební - bydlení 3 008 m², Podíl 17 % o výměře 501 m²: 188 001",
+      "link": "https://reality.bazos.cz/inzerat/227517433/stavebni-bydleni-3-008-m-podil-17-o-vymere-501-m.php",
+      "locality": null,
+      "price_czk": 188001,
+      "price_per_m2": null,
+      "area_m2": 3008,
+      "gps": null,
+      "parcel_ref": "k.ú. Ostroměř, p.č. 283/21",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:40:16.062930+00:00",
+      "noise_reasons": [
+        "co_ownership"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517434/les-6-306-m.php",
+      "source": "bazos",
+      "title": "Les 6 306 m²: 76 297",
+      "link": "https://reality.bazos.cz/inzerat/227517434/les-6-306-m.php",
+      "locality": null,
+      "price_czk": 76297,
+      "price_per_m2": null,
+      "area_m2": 6306,
+      "gps": null,
+      "parcel_ref": "k.ú. Trnová u Katusic, p.č. 61",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:40:16.050821+00:00",
+      "noise_reasons": []
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517436/zahrada-1-854-m-podil-50-o-vymere-663-m.php",
+      "source": "bazos",
+      "title": "Zahrada 1 854 m², Podíl 50 % o výměře 663 m²: 23 225",
+      "link": "https://reality.bazos.cz/inzerat/227517436/zahrada-1-854-m-podil-50-o-vymere-663-m.php",
+      "locality": null,
+      "price_czk": 23225,
+      "price_per_m2": null,
+      "area_m2": 1854,
+      "gps": null,
+      "parcel_ref": "k.ú. Slatina nad Úpou, p.č. 1925/2",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:40:16.038864+00:00",
+      "noise_reasons": [
+        "co_ownership"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517437/les-12-621-m-podil-20-o-vymere-2-524-m.php",
+      "source": "bazos",
+      "title": "Les 12 621 m², Podíl 20 % o výměře 2 524 m²: 43 750",
+      "link": "https://reality.bazos.cz/inzerat/227517437/les-12-621-m-podil-20-o-vymere-2-524-m.php",
+      "locality": null,
+      "price_czk": 43750,
+      "price_per_m2": null,
+      "area_m2": 12621,
+      "gps": null,
+      "parcel_ref": "k.ú. Bělá pod Bezdězem, p.č. 2503/5",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:40:16.027562+00:00",
+      "noise_reasons": [
+        "co_ownership"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517455/les-3-891-m-podil-50-o-vymere-932-m.php",
+      "source": "bazos",
+      "title": "Les 3 891 m², Podíl 50 % o výměře 932 m²: 17 913",
+      "link": "https://reality.bazos.cz/inzerat/227517455/les-3-891-m-podil-50-o-vymere-932-m.php",
+      "locality": null,
+      "price_czk": 17913,
+      "price_per_m2": null,
+      "area_m2": 3891,
+      "gps": null,
+      "parcel_ref": "p.č. 660",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:40:16.015638+00:00",
+      "noise_reasons": [
+        "co_ownership"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517459/les-34-552-m-podil-33-o-vymere-12-102-m.php",
+      "source": "bazos",
+      "title": "Les 34 552 m², Podíl 33 % o výměře 12 102 m²: 157 593",
+      "link": "https://reality.bazos.cz/inzerat/227517459/les-34-552-m-podil-33-o-vymere-12-102-m.php",
+      "locality": null,
+      "price_czk": 157593,
+      "price_per_m2": null,
+      "area_m2": 34552,
+      "gps": null,
+      "parcel_ref": "k.ú. Fojtovice u Heřmanova, p.č. 2047",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:40:15.945397+00:00",
+      "noise_reasons": [
+        "co_ownership"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517226/pole-10-192-m-podil-4-o-vymere-425-m.php",
+      "source": "bazos",
+      "title": "Pole 10 192 m², Podíl 4 % o výměře 425 m²: 25 587",
+      "link": "https://reality.bazos.cz/inzerat/227517226/pole-10-192-m-podil-4-o-vymere-425-m.php",
+      "locality": null,
+      "price_czk": 25587,
+      "price_per_m2": null,
+      "area_m2": 10192,
+      "gps": null,
+      "parcel_ref": "k.ú. Hrušky, p.č. 2078/308",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:20:13.088473+00:00",
+      "noise_reasons": [
+        "co_ownership",
+        "zpf"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517227/pole-7-104-m-podil-38-o-vymere-2-509-m.php",
+      "source": "bazos",
+      "title": "Pole 7 104 m², Podíl 38 % o výměře 2 509 m²: 52 075",
+      "link": "https://reality.bazos.cz/inzerat/227517227/pole-7-104-m-podil-38-o-vymere-2-509-m.php",
+      "locality": null,
+      "price_czk": 52075,
+      "price_per_m2": null,
+      "area_m2": 7104,
+      "gps": null,
+      "parcel_ref": "k.ú. Javorník nad Veličkou, p.č. 7794",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:20:13.074783+00:00",
+      "noise_reasons": [
+        "co_ownership",
+        "zpf"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517228/spekulacni-komercni-a-ostatni-2-149-m-podil-38-o-vymer.php",
+      "source": "bazos",
+      "title": "Spekulační - komerční a ostatní 2 149 m², Podíl 38 % o výměř: 21 288",
+      "link": "https://reality.bazos.cz/inzerat/227517228/spekulacni-komercni-a-ostatni-2-149-m-podil-38-o-vymer.php",
+      "locality": null,
+      "price_czk": 21288,
+      "price_per_m2": null,
+      "area_m2": 2149,
+      "gps": null,
+      "parcel_ref": "k.ú. Javorník nad Veličkou, p.č. 8933",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:20:13.062428+00:00",
+      "noise_reasons": [
+        "co_ownership",
+        "speculative"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517230/pole-1-581-m-podil-50-o-vymere-791-m.php",
+      "source": "bazos",
+      "title": "Pole 1 581 m², Podíl 50 % o výměře 791 m²: 23 760",
+      "link": "https://reality.bazos.cz/inzerat/227517230/pole-1-581-m-podil-50-o-vymere-791-m.php",
+      "locality": null,
+      "price_czk": 23760,
+      "price_per_m2": null,
+      "area_m2": 1581,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:20:13.050331+00:00",
+      "noise_reasons": [
+        "co_ownership",
+        "zpf"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517244/pole-4-102-m-podil-25-o-vymere-1-059-m.php",
+      "source": "bazos",
+      "title": "Pole 4 102 m², Podíl 25 % o výměře 1 059 m²: 46 822",
+      "link": "https://reality.bazos.cz/inzerat/227517244/pole-4-102-m-podil-25-o-vymere-1-059-m.php",
+      "locality": null,
+      "price_czk": 46822,
+      "price_per_m2": null,
+      "area_m2": 4102,
+      "gps": null,
+      "parcel_ref": "k.ú. Velká nad Veličkou, p.č. 2229",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:20:13.038177+00:00",
+      "noise_reasons": [
+        "co_ownership",
+        "zpf"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517247/zahrada-3-510-m-podil-63-o-vymere-1-285-m.php",
+      "source": "bazos",
+      "title": "Zahrada 3 510 m², Podíl 63 % o výměře 1 285 m²: 33 843",
+      "link": "https://reality.bazos.cz/inzerat/227517247/zahrada-3-510-m-podil-63-o-vymere-1-285-m.php",
+      "locality": null,
+      "price_czk": 33843,
+      "price_per_m2": null,
+      "area_m2": 3510,
+      "gps": null,
+      "parcel_ref": "k.ú. Bzenec, p.č. 3003/71",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:20:13.022684+00:00",
+      "noise_reasons": [
+        "co_ownership"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517249/les-2-479-m-podil-50-o-vymere-883-m.php",
+      "source": "bazos",
+      "title": "Les 2 479 m², Podíl 50 % o výměře 883 m²: 19 372",
+      "link": "https://reality.bazos.cz/inzerat/227517249/les-2-479-m-podil-50-o-vymere-883-m.php",
+      "locality": null,
+      "price_czk": 19372,
+      "price_per_m2": null,
+      "area_m2": 2479,
+      "gps": null,
+      "parcel_ref": "k.ú. Popovice u Uherského Hradiště, p.č. 1101/3",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:20:12.992028+00:00",
+      "noise_reasons": [
+        "co_ownership"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517266/les-4-924-m-podil-50-o-vymere-2-462-m.php",
+      "source": "bazos",
+      "title": "Les 4 924 m², Podíl 50 % o výměře 2 462 m²: 32 562",
+      "link": "https://reality.bazos.cz/inzerat/227517266/les-4-924-m-podil-50-o-vymere-2-462-m.php",
+      "locality": null,
+      "price_czk": 32562,
+      "price_per_m2": null,
+      "area_m2": 4924,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:20:12.979474+00:00",
+      "noise_reasons": [
+        "co_ownership"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517268/spekulacni-komercni-a-ostatni-2-382-m-podil-17-o-vymer.php",
+      "source": "bazos",
+      "title": "Spekulační - komerční a ostatní 2 382 m², Podíl 17 % o výměř: 31 862",
+      "link": "https://reality.bazos.cz/inzerat/227517268/spekulacni-komercni-a-ostatni-2-382-m-podil-17-o-vymer.php",
+      "locality": null,
+      "price_czk": 31862,
+      "price_per_m2": null,
+      "area_m2": 2382,
+      "gps": null,
+      "parcel_ref": "k.ú. Blišice, p.č. 406/2",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:20:12.956628+00:00",
+      "noise_reasons": [
+        "co_ownership",
+        "speculative"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517269/pole-1-589-m-podil-38-o-vymere-596-m.php",
+      "source": "bazos",
+      "title": "Pole 1 589 m², Podíl 38 % o výměře 596 m²: 15 585",
+      "link": "https://reality.bazos.cz/inzerat/227517269/pole-1-589-m-podil-38-o-vymere-596-m.php",
+      "locality": null,
+      "price_czk": 15585,
+      "price_per_m2": null,
+      "area_m2": 1589,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:20:12.940568+00:00",
+      "noise_reasons": [
+        "co_ownership",
+        "zpf"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517270/les-2-135-m.php",
+      "source": "bazos",
+      "title": "Les 2 135 m²: 36 963",
+      "link": "https://reality.bazos.cz/inzerat/227517270/les-2-135-m.php",
+      "locality": null,
+      "price_czk": 36963,
+      "price_per_m2": null,
+      "area_m2": 2135,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:20:12.929715+00:00",
+      "noise_reasons": []
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517283/les-659-064-m-podil-4-o-vymere-29-065-m.php",
+      "source": "bazos",
+      "title": "Les 659 064 m², Podíl 4 % o výměře 29 065 m²: 401 236",
+      "link": "https://reality.bazos.cz/inzerat/227517283/les-659-064-m-podil-4-o-vymere-29-065-m.php",
+      "locality": null,
+      "price_czk": 401236,
+      "price_per_m2": null,
+      "area_m2": 659064,
+      "gps": null,
+      "parcel_ref": "k.ú. Troubsko, p.č. 1337/1",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:20:12.920020+00:00",
+      "noise_reasons": [
+        "co_ownership"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517284/les-6-462-m-podil-17-o-vymere-1-077-m.php",
+      "source": "bazos",
+      "title": "Les 6 462 m², Podíl 17 % o výměře 1 077 m²: 33 830",
+      "link": "https://reality.bazos.cz/inzerat/227517284/les-6-462-m-podil-17-o-vymere-1-077-m.php",
+      "locality": null,
+      "price_czk": 33830,
+      "price_per_m2": null,
+      "area_m2": 6462,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:20:12.909594+00:00",
+      "noise_reasons": [
+        "co_ownership"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517285/spekulacni-komercni-a-ostatni-4-089-m.php",
+      "source": "bazos",
+      "title": "Spekulační - komerční a ostatní 4 089 m²: 45 446",
+      "link": "https://reality.bazos.cz/inzerat/227517285/spekulacni-komercni-a-ostatni-4-089-m.php",
+      "locality": null,
+      "price_czk": 45446,
+      "price_per_m2": null,
+      "area_m2": 4089,
+      "gps": null,
+      "parcel_ref": "k.ú. Doupě, p.č. 3034",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:20:12.900783+00:00",
+      "noise_reasons": [
+        "speculative"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517286/les-54-445-m-podil-50-o-vymere-6-187-m.php",
+      "source": "bazos",
+      "title": "Les 54 445 m², Podíl 50 % o výměře 6 187 m²: 169 195",
+      "link": "https://reality.bazos.cz/inzerat/227517286/les-54-445-m-podil-50-o-vymere-6-187-m.php",
+      "locality": null,
+      "price_czk": 169195,
+      "price_per_m2": null,
+      "area_m2": 54445,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:20:12.890668+00:00",
+      "noise_reasons": [
+        "co_ownership"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517287/pole-4-774-m-podil-8-o-vymere-550-m.php",
+      "source": "bazos",
+      "title": "Pole 4 774 m², Podíl 8 % o výměře 550 m²: 21 354",
+      "link": "https://reality.bazos.cz/inzerat/227517287/pole-4-774-m-podil-8-o-vymere-550-m.php",
+      "locality": null,
+      "price_czk": 21354,
+      "price_per_m2": null,
+      "area_m2": 4774,
+      "gps": null,
+      "parcel_ref": "k.ú. Zdounky, p.č. 1114/80",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:20:12.880775+00:00",
+      "noise_reasons": [
+        "co_ownership",
+        "zpf"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517296/pole-6-902-m-podil-33-o-vymere-1-329-m.php",
+      "source": "bazos",
+      "title": "Pole 6 902 m², Podíl 33 % o výměře 1 329 m²: 44 993",
+      "link": "https://reality.bazos.cz/inzerat/227517296/pole-6-902-m-podil-33-o-vymere-1-329-m.php",
+      "locality": null,
+      "price_czk": 44993,
+      "price_per_m2": null,
+      "area_m2": 6902,
+      "gps": null,
+      "parcel_ref": "k.ú. Zlámanka, p.č. 276/7",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:20:12.870133+00:00",
+      "noise_reasons": [
+        "co_ownership",
+        "zpf"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517297/zahrada-1-371-m-podil-20-o-vymere-274-m.php",
+      "source": "bazos",
+      "title": "Zahrada 1 371 m², Podíl 20 % o výměře 274 m²: 12 826",
+      "link": "https://reality.bazos.cz/inzerat/227517297/zahrada-1-371-m-podil-20-o-vymere-274-m.php",
+      "locality": null,
+      "price_czk": 12826,
+      "price_per_m2": null,
+      "area_m2": 1371,
+      "gps": null,
+      "parcel_ref": "k.ú. Zděchov, p.č. 1514/12",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:20:12.860122+00:00",
+      "noise_reasons": [
+        "co_ownership"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517299/les-11-605-m-podil-50-o-vymere-5-803-m.php",
+      "source": "bazos",
+      "title": "Les 11 605 m², Podíl 50 % o výměře 5 803 m²: 65 544",
+      "link": "https://reality.bazos.cz/inzerat/227517299/les-11-605-m-podil-50-o-vymere-5-803-m.php",
+      "locality": null,
+      "price_czk": 65544,
+      "price_per_m2": null,
+      "area_m2": 11605,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:20:12.850373+00:00",
+      "noise_reasons": [
+        "co_ownership"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517300/les-49-993-m-podil-67-o-vymere-25-160-m.php",
+      "source": "bazos",
+      "title": "Les 49 993 m², Podíl 67 % o výměře 25 160 m²: 258 272",
+      "link": "https://reality.bazos.cz/inzerat/227517300/les-49-993-m-podil-67-o-vymere-25-160-m.php",
+      "locality": null,
+      "price_czk": 258272,
+      "price_per_m2": null,
+      "area_m2": 49993,
+      "gps": null,
+      "parcel_ref": "k.ú. Kuřimská Nová Ves, p.č. 429/2",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:20:12.838582+00:00",
+      "noise_reasons": [
+        "co_ownership"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517301/pole-24-288-m-podil-13-o-vymere-1-308-m.php",
+      "source": "bazos",
+      "title": "Pole 24 288 m², Podíl 13 % o výměře 1 308 m²: 37 328",
+      "link": "https://reality.bazos.cz/inzerat/227517301/pole-24-288-m-podil-13-o-vymere-1-308-m.php",
+      "locality": null,
+      "price_czk": 37328,
+      "price_per_m2": null,
+      "area_m2": 24288,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:20:12.826698+00:00",
+      "noise_reasons": [
+        "co_ownership",
+        "zpf"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517313/pole-3-010-m-podil-17-o-vymere-502-m.php",
+      "source": "bazos",
+      "title": "Pole 3 010 m², Podíl 17 % o výměře 502 m²: 36 572",
+      "link": "https://reality.bazos.cz/inzerat/227517313/pole-3-010-m-podil-17-o-vymere-502-m.php",
+      "locality": null,
+      "price_czk": 36572,
+      "price_per_m2": null,
+      "area_m2": 3010,
+      "gps": null,
+      "parcel_ref": "k.ú. Otinoves, p.č. 1407/4",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:20:12.816514+00:00",
+      "noise_reasons": [
+        "co_ownership",
+        "zpf"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517316/spekulacni-komercni-a-ostatni-7-320-m-podil-17-o-vymer.php",
+      "source": "bazos",
+      "title": "Spekulační - komerční a ostatní 7 320 m², Podíl 17 % o výměř: 91 479",
+      "link": "https://reality.bazos.cz/inzerat/227517316/spekulacni-komercni-a-ostatni-7-320-m-podil-17-o-vymer.php",
+      "locality": null,
+      "price_czk": 91479,
+      "price_per_m2": null,
+      "area_m2": 7320,
+      "gps": null,
+      "parcel_ref": "k.ú. Mosty u Jablunkova, p.č. 3471/33",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:20:12.806744+00:00",
+      "noise_reasons": [
+        "co_ownership",
+        "speculative"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517334/spekulacni-komercni-a-ostatni-1-223-m-podil-50-o-vymer.php",
+      "source": "bazos",
+      "title": "Spekulační - komerční a ostatní 1 223 m², Podíl 50 % o výměř: 52 700",
+      "link": "https://reality.bazos.cz/inzerat/227517334/spekulacni-komercni-a-ostatni-1-223-m-podil-50-o-vymer.php",
+      "locality": null,
+      "price_czk": 52700,
+      "price_per_m2": null,
+      "area_m2": 1223,
+      "gps": null,
+      "parcel_ref": "k.ú. Sedlec u Votic, p.č. 163/7",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:20:12.796622+00:00",
+      "noise_reasons": [
+        "co_ownership",
+        "speculative"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517337/les-15-009-m.php",
+      "source": "bazos",
+      "title": "Les 15 009 m²: 144 267",
+      "link": "https://reality.bazos.cz/inzerat/227517337/les-15-009-m.php",
+      "locality": null,
+      "price_czk": 144267,
+      "price_per_m2": null,
+      "area_m2": 15009,
+      "gps": null,
+      "parcel_ref": "k.ú. Metylovice, p.č. 421/1",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:20:12.788056+00:00",
+      "noise_reasons": []
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227517338/les-3-572-m-podil-50-o-vymere-1-786-m.php",
+      "source": "bazos",
+      "title": "Les 3 572 m², Podíl 50 % o výměře 1 786 m²: 40 800",
+      "link": "https://reality.bazos.cz/inzerat/227517338/les-3-572-m-podil-50-o-vymere-1-786-m.php",
+      "locality": null,
+      "price_czk": 40800,
+      "price_per_m2": null,
+      "area_m2": 3572,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-09T03:20:12.768892+00:00",
+      "noise_reasons": [
+        "co_ownership"
+      ]
+    },
     {
       "guid": "house:https://reality.bazos.cz/inzerat/227516772/prodej-rd-62-220-m2-hosp-budova-garaz-pozemek-1-193-m.php",
       "source": "house",
@@ -84500,23 +85407,6 @@
       "noise_reasons": []
     },
     {
-      "guid": "bazos:https://reality.bazos.cz/inzerat/226398633/prodej-pozemku-luhacovice-854-008-m2-podil-202339012.php",
-      "source": "bazos",
-      "title": "Prodej pozemků Luhačovice 854 008 m2, podíl 202/339012: 13 000",
-      "link": "https://reality.bazos.cz/inzerat/226398633/prodej-pozemku-luhacovice-854-008-m2-podil-202339012.php",
-      "locality": null,
-      "price_czk": 13000,
-      "price_per_m2": null,
-      "area_m2": 854008,
-      "gps": null,
-      "parcel_ref": "",
-      "is_structure": false,
-      "first_seen": "2026-11-13T21:00:18.019763+00:00",
-      "noise_reasons": [
-        "co_ownership"
-      ]
-    },
-    {
       "guid": "bazos:https://reality.bazos.cz/inzerat/226394055/prodej-ovocneho-sadu-o-vymere-1062-m2-v-tistine.php",
       "source": "bazos",
       "title": "Prodej ovocného sadu o výměře 1062 m2 v Tištíně: 400 000",
@@ -139009,24 +139899,6 @@
       ]
     },
     {
-      "guid": "bazos:https://reality.bazos.cz/inzerat/225834196/pole-18-718-m-podil-17-o-vymere-3-120-m.php",
-      "source": "bazos",
-      "title": "Pole 18 718 m², Podíl 17 % o výměře 3 120 m²: 81 218",
-      "link": "https://reality.bazos.cz/inzerat/225834196/pole-18-718-m-podil-17-o-vymere-3-120-m.php",
-      "locality": null,
-      "price_czk": 81218,
-      "price_per_m2": null,
-      "area_m2": 18718,
-      "gps": null,
-      "parcel_ref": "",
-      "is_structure": false,
-      "first_seen": "2026-11-01T04:40:17.173387+00:00",
-      "noise_reasons": [
-        "co_ownership",
-        "zpf"
-      ]
-    },
-    {
       "guid": "bazos:https://reality.bazos.cz/inzerat/225834197/pole-22-844-m-podil-27-o-vymere-6-230-m.php",
       "source": "bazos",
       "title": "Pole 22 844 m², Podíl 27 % o výměře 6 230 m²: 177 000",
@@ -139233,24 +140105,6 @@
       "parcel_ref": "",
       "is_structure": false,
       "first_seen": "2026-11-01T04:40:16.888721+00:00",
-      "noise_reasons": [
-        "co_ownership",
-        "zpf"
-      ]
-    },
-    {
-      "guid": "bazos:https://reality.bazos.cz/inzerat/225834235/pole-10-940-m-podil-17-o-vymere-1-570-m.php",
-      "source": "bazos",
-      "title": "Pole 10 940 m², Podíl 17 % o výměře 1 570 m²: 40 900",
-      "link": "https://reality.bazos.cz/inzerat/225834235/pole-10-940-m-podil-17-o-vymere-1-570-m.php",
-      "locality": null,
-      "price_czk": 40900,
-      "price_per_m2": null,
-      "area_m2": 10940,
-      "gps": null,
-      "parcel_ref": "",
-      "is_structure": false,
-      "first_seen": "2026-11-01T04:40:16.878607+00:00",
       "noise_reasons": [
         "co_ownership",
         "zpf"
@@ -139479,24 +140333,6 @@
       "parcel_ref": "",
       "is_structure": false,
       "first_seen": "2026-11-01T04:40:16.432700+00:00",
-      "noise_reasons": [
-        "co_ownership",
-        "zpf"
-      ]
-    },
-    {
-      "guid": "bazos:https://reality.bazos.cz/inzerat/225833926/pole-6-393-m-podil-50-o-vymere-1-523-m.php",
-      "source": "bazos",
-      "title": "Pole 6 393 m², Podíl 50 % o výměře 1 523 m²: 28 556",
-      "link": "https://reality.bazos.cz/inzerat/225833926/pole-6-393-m-podil-50-o-vymere-1-523-m.php",
-      "locality": null,
-      "price_czk": 28556,
-      "price_per_m2": null,
-      "area_m2": 6393,
-      "gps": null,
-      "parcel_ref": "k.ú. Záblatí u Ponědraže, p.č. 1347/129",
-      "is_structure": false,
-      "first_seen": "2026-11-01T04:20:15.648863+00:00",
       "noise_reasons": [
         "co_ownership",
         "zpf"

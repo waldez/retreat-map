@@ -1,19 +1,444 @@
 {
-  "generated_at": "2026-12-10T14:05:30.452386+00:00",
-  "count": 15450,
-  "noise_count": 8518,
+  "generated_at": "2026-12-10T17:03:57.957362+00:00",
+  "count": 15451,
+  "noise_count": 8531,
   "sources": {
-    "bazos": 9044,
+    "bazos": 9038,
     "bezrealitky": 957,
     "cevd": 9,
-    "chata": 164,
-    "house": 1427,
+    "chata": 163,
+    "house": 1429,
     "portaldrazeb": 8,
     "spu": 1895,
-    "sreality": 1933,
+    "sreality": 1939,
     "uzsvm": 13
   },
   "listings": [
+    {
+      "guid": "sreality:4271898700",
+      "source": "sreality",
+      "title": "Prodej zahrady 1555 m² — Nezabudice, Rakovník, Středočeský kraj",
+      "link": "https://www.sreality.cz/detail/prodej/pozemek/zahrada/nezabudice-nezabudice-/4271898700",
+      "locality": null,
+      "price_czk": 399000,
+      "price_per_m2": 257,
+      "area_m2": 1555,
+      "gps": {
+        "lat": 50.00225,
+        "lon": 13.807648
+      },
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-10T17:00:19.446428+00:00",
+      "noise_reasons": []
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227586794/prodam-pole.php",
+      "source": "bazos",
+      "title": "Prodám pole: 100 395",
+      "link": "https://reality.bazos.cz/inzerat/227586794/prodam-pole.php",
+      "locality": null,
+      "price_czk": 100395,
+      "price_per_m2": null,
+      "area_m2": null,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-10T16:40:15.847383+00:00",
+      "noise_reasons": [
+        "zpf"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227585938/prodej-pole-v-ku-sudomerice-evc-2026-03-17-073627.php",
+      "source": "bazos",
+      "title": "Prodej pole v k.ú. Sudoměřice, ev.č. 2026-03-17-073627: 110 000",
+      "link": "https://reality.bazos.cz/inzerat/227585938/prodej-pole-v-ku-sudomerice-evc-2026-03-17-073627.php",
+      "locality": null,
+      "price_czk": 110000,
+      "price_per_m2": null,
+      "area_m2": null,
+      "gps": null,
+      "parcel_ref": "k.ú. Sudoměřice, p.č. 2108",
+      "is_structure": false,
+      "first_seen": "2026-12-10T16:20:13.790122+00:00",
+      "noise_reasons": [
+        "zpf"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227585782/nabizim-ke-koupi-pozemek-polosamota-moznost-pro-glamping.php",
+      "source": "bazos",
+      "title": "Pozemek ke koupi, polosamota, možnost pro glamping, karavan: V textu",
+      "link": "https://reality.bazos.cz/inzerat/227585782/nabizim-ke-koupi-pozemek-polosamota-moznost-pro-glamping.php",
+      "locality": null,
+      "price_czk": null,
+      "price_per_m2": null,
+      "area_m2": null,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-10T16:00:13.859925+00:00",
+      "noise_reasons": []
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227584729/prodej-pozemku-19-620-m-olomouc-neredin-evc-00177.php",
+      "source": "bazos",
+      "title": "Prodej pozemku, 19 620 m² - Olomouc - Neředín, ev.č. 00177: V textu",
+      "link": "https://reality.bazos.cz/inzerat/227584729/prodej-pozemku-19-620-m-olomouc-neredin-evc-00177.php",
+      "locality": null,
+      "price_czk": null,
+      "price_per_m2": null,
+      "area_m2": 19620,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-10T15:40:22.113860+00:00",
+      "noise_reasons": []
+    },
+    {
+      "guid": "house:https://reality.bazos.cz/inzerat/227584475/prodej-cinzovniho-domu-450-m-horni-redice.php",
+      "source": "house",
+      "title": "Prodej činžovního domu 450 m² Horní Ředice: Dohodou",
+      "link": "https://reality.bazos.cz/inzerat/227584475/prodej-cinzovniho-domu-450-m-horni-redice.php",
+      "locality": null,
+      "price_czk": null,
+      "price_per_m2": null,
+      "area_m2": 450,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": true,
+      "first_seen": "2026-12-10T15:20:14.888284+00:00",
+      "noise_reasons": []
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227584598/prodej-pozemku-k-bydleni-s-lesem-a-loukou-64409-m-zablati.php",
+      "source": "bazos",
+      "title": "Prodej pozemku k bydlení s lesem a loukou, 64409 m², Záblatí: Dohodou",
+      "link": "https://reality.bazos.cz/inzerat/227584598/prodej-pozemku-k-bydleni-s-lesem-a-loukou-64409-m-zablati.php",
+      "locality": null,
+      "price_czk": null,
+      "price_per_m2": null,
+      "area_m2": 64409,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-10T15:20:13.836188+00:00",
+      "noise_reasons": []
+    },
+    {
+      "guid": "house:https://reality.bazos.cz/inzerat/227583584/prodej-rodinneho-domu-242-m-ustin.php",
+      "source": "house",
+      "title": "Prodej rodinného domu, 242 m², Ústín: Dohodou",
+      "link": "https://reality.bazos.cz/inzerat/227583584/prodej-rodinneho-domu-242-m-ustin.php",
+      "locality": null,
+      "price_czk": null,
+      "price_per_m2": null,
+      "area_m2": 242,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": true,
+      "first_seen": "2026-12-10T15:00:18.611058+00:00",
+      "noise_reasons": []
+    },
+    {
+      "guid": "house:https://reality.bazos.cz/inzerat/227583854/prodej-vicegeneracniho-domu-702-m-zittau-nemecko.php",
+      "source": "house",
+      "title": "Prodej vícegeneračního domu 702 m², zittau, Německo: 1 499 999",
+      "link": "https://reality.bazos.cz/inzerat/227583854/prodej-vicegeneracniho-domu-702-m-zittau-nemecko.php",
+      "locality": null,
+      "price_czk": 1499999,
+      "price_per_m2": null,
+      "area_m2": 702,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": true,
+      "first_seen": "2026-12-10T15:00:18.590678+00:00",
+      "noise_reasons": []
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227583522/zemedelska-puda-prodej-blazovice-brno-venkov.php",
+      "source": "bazos",
+      "title": "Zemědělská půda, prodej, Blažovice, Brno-venkov: 363 944",
+      "link": "https://reality.bazos.cz/inzerat/227583522/zemedelska-puda-prodej-blazovice-brno-venkov.php",
+      "locality": null,
+      "price_czk": 363944,
+      "price_per_m2": null,
+      "area_m2": null,
+      "gps": null,
+      "parcel_ref": "p.č. 721/31",
+      "is_structure": false,
+      "first_seen": "2026-12-10T15:00:16.679103+00:00",
+      "noise_reasons": [
+        "zpf"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227583542/spekulacni-komercni-a-ostatni-247-m-podil-10-o-vymere.php",
+      "source": "bazos",
+      "title": "Spekulační - komerční a ostatní 247 m², Podíl 10 % o výměře: 1 359",
+      "link": "https://reality.bazos.cz/inzerat/227583542/spekulacni-komercni-a-ostatni-247-m-podil-10-o-vymere.php",
+      "locality": null,
+      "price_czk": 1359,
+      "price_per_m2": null,
+      "area_m2": 247,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-10T15:00:16.645845+00:00",
+      "noise_reasons": [
+        "co_ownership",
+        "speculative"
+      ]
+    },
+    {
+      "guid": "house:https://reality.bazos.cz/inzerat/227583394/prodej-rodinneho-domu-130-m-herrnhut-nemecko-evc-06190.php",
+      "source": "house",
+      "title": "Prodej rodinného domu 130 m², Herrnhut, Německo, ev.č. 06190: 799 999",
+      "link": "https://reality.bazos.cz/inzerat/227583394/prodej-rodinneho-domu-130-m-herrnhut-nemecko-evc-06190.php",
+      "locality": null,
+      "price_czk": 799999,
+      "price_per_m2": null,
+      "area_m2": 130,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": true,
+      "first_seen": "2026-12-10T14:40:16.891187+00:00",
+      "noise_reasons": []
+    },
+    {
+      "guid": "sreality:2820038732",
+      "source": "sreality",
+      "title": "Prodej pole 505 m² — Holedeč – Veletice, Louny, Ústecký kraj",
+      "link": "https://www.sreality.cz/detail/prodej/pozemek/pole/holedec-veletice-/2820038732",
+      "locality": null,
+      "price_czk": 25250,
+      "price_per_m2": 50,
+      "area_m2": 505,
+      "gps": {
+        "lat": 50.296304,
+        "lon": 13.573599
+      },
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-10T14:40:15.827430+00:00",
+      "noise_reasons": [
+        "zpf"
+      ]
+    },
+    {
+      "guid": "sreality:1779851340",
+      "source": "sreality",
+      "title": "Prodej pole 5432 m² — Blažovice, Brno-venkov, Jihomoravský kraj",
+      "link": "https://www.sreality.cz/detail/prodej/pozemek/pole/blazovice-blazovice-/1779851340",
+      "locality": null,
+      "price_czk": 363944,
+      "price_per_m2": 67,
+      "area_m2": 5432,
+      "gps": {
+        "lat": 49.165686,
+        "lon": 16.786112
+      },
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-10T14:40:15.817567+00:00",
+      "noise_reasons": [
+        "zpf"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227582942/louka-prodej-sloup-blansko.php",
+      "source": "bazos",
+      "title": "Louka, prodej, Sloup, Blansko: 201 916",
+      "link": "https://reality.bazos.cz/inzerat/227582942/louka-prodej-sloup-blansko.php",
+      "locality": null,
+      "price_czk": 201916,
+      "price_per_m2": null,
+      "area_m2": null,
+      "gps": null,
+      "parcel_ref": "k.ú. Sloup v Moravském krasu, p.č. 1297",
+      "is_structure": false,
+      "first_seen": "2026-12-10T14:40:15.523492+00:00",
+      "noise_reasons": [
+        "zpf"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227583115/louka-prodej-prosicka-sec-chrudim.php",
+      "source": "bazos",
+      "title": "Louka, prodej, Prosíčka, Seč, Chrudim: 384 334",
+      "link": "https://reality.bazos.cz/inzerat/227583115/louka-prodej-prosicka-sec-chrudim.php",
+      "locality": null,
+      "price_czk": 384334,
+      "price_per_m2": null,
+      "area_m2": null,
+      "gps": null,
+      "parcel_ref": "k.ú. Seč, p.č. 1060/1",
+      "is_structure": false,
+      "first_seen": "2026-12-10T14:40:15.509204+00:00",
+      "noise_reasons": [
+        "zpf"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227583324/zemedelska-puda-prodej-ocmanice-trebic.php",
+      "source": "bazos",
+      "title": "Zemědělská půda, prodej, Ocmanice, Třebíč: 395 118",
+      "link": "https://reality.bazos.cz/inzerat/227583324/zemedelska-puda-prodej-ocmanice-trebic.php",
+      "locality": null,
+      "price_czk": 395118,
+      "price_per_m2": null,
+      "area_m2": null,
+      "gps": null,
+      "parcel_ref": "k.ú. Ocmanice, p.č. 3336",
+      "is_structure": false,
+      "first_seen": "2026-12-10T14:40:15.439658+00:00",
+      "noise_reasons": [
+        "zpf"
+      ]
+    },
+    {
+      "guid": "house:https://reality.bazos.cz/inzerat/227582707/prodej-rodinneho-domu-137-m-sternberk-ul-babicka.php",
+      "source": "house",
+      "title": "Prodej rodinného domu, 137 m², Šternberk, ul. Babická: Dohodou",
+      "link": "https://reality.bazos.cz/inzerat/227582707/prodej-rodinneho-domu-137-m-sternberk-ul-babicka.php",
+      "locality": null,
+      "price_czk": null,
+      "price_per_m2": null,
+      "area_m2": 137,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": true,
+      "first_seen": "2026-12-10T14:20:15.698044+00:00",
+      "noise_reasons": []
+    },
+    {
+      "guid": "house:https://reality.bazos.cz/inzerat/227582741/prodej-rodinneho-domu-210-m-olsany-u-prostejova.php",
+      "source": "house",
+      "title": "Prodej rodinného domu, 210 m², Olšany u Prostějova: Dohodou",
+      "link": "https://reality.bazos.cz/inzerat/227582741/prodej-rodinneho-domu-210-m-olsany-u-prostejova.php",
+      "locality": null,
+      "price_czk": null,
+      "price_per_m2": null,
+      "area_m2": 210,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": true,
+      "first_seen": "2026-12-10T14:20:15.681308+00:00",
+      "noise_reasons": []
+    },
+    {
+      "guid": "sreality:1662410828",
+      "source": "sreality",
+      "title": "Prodej louky 4589 m² — Sloup, Blansko, Jihomoravský kraj",
+      "link": "https://www.sreality.cz/detail/prodej/pozemek/louka/sloup-sloup-/1662410828",
+      "locality": null,
+      "price_czk": 201916,
+      "price_per_m2": 44,
+      "area_m2": 4589,
+      "gps": {
+        "lat": 49.414786,
+        "lon": 16.739532
+      },
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-10T14:20:14.620277+00:00",
+      "noise_reasons": [
+        "zpf"
+      ]
+    },
+    {
+      "guid": "sreality:2098618444",
+      "source": "sreality",
+      "title": "Prodej louky 8541 m² — Seč – Prosíčka, Chrudim, Pardubický kraj",
+      "link": "https://www.sreality.cz/detail/prodej/pozemek/louka/sec-prosicka-/2098618444",
+      "locality": null,
+      "price_czk": 384334,
+      "price_per_m2": 45,
+      "area_m2": 8541,
+      "gps": {
+        "lat": 49.821588,
+        "lon": 15.694742
+      },
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-10T14:20:14.599165+00:00",
+      "noise_reasons": [
+        "zpf"
+      ]
+    },
+    {
+      "guid": "sreality:3474350156",
+      "source": "sreality",
+      "title": "Prodej pole 3571 m² — Brandýs nad Labem-Stará Boleslav – Stará Boleslav, Praha-východ, Středočeský kraj",
+      "link": "https://www.sreality.cz/detail/prodej/pozemek/pole/brandys-nad-labem-stara-boleslav-stara-boleslav-/3474350156",
+      "locality": null,
+      "price_czk": 224973,
+      "price_per_m2": 63,
+      "area_m2": 3571,
+      "gps": {
+        "lat": 50.20022,
+        "lon": 14.67858
+      },
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-10T14:20:14.585547+00:00",
+      "noise_reasons": [
+        "zpf"
+      ]
+    },
+    {
+      "guid": "sreality:253124684",
+      "source": "sreality",
+      "title": "Prodej pole 7317 m² — Ocmanice, Třebíč, Kraj Vysočina",
+      "link": "https://www.sreality.cz/detail/prodej/pozemek/pole/ocmanice-ocmanice-/253124684",
+      "locality": null,
+      "price_czk": 395118,
+      "price_per_m2": 54,
+      "area_m2": 7317,
+      "gps": {
+        "lat": 49.233143,
+        "lon": 16.125296
+      },
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-10T14:20:14.573476+00:00",
+      "noise_reasons": [
+        "zpf"
+      ]
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227582377/prodej-pozemku-k-indiv-rekreaci-3596-m-zabreh.php",
+      "source": "bazos",
+      "title": "Prodej pozemku k indiv. rekreaci, 3596 m², Zábřeh: Dohodou",
+      "link": "https://reality.bazos.cz/inzerat/227582377/prodej-pozemku-k-indiv-rekreaci-3596-m-zabreh.php",
+      "locality": null,
+      "price_czk": null,
+      "price_per_m2": null,
+      "area_m2": 3596,
+      "gps": null,
+      "parcel_ref": "",
+      "is_structure": false,
+      "first_seen": "2026-12-10T14:20:14.365229+00:00",
+      "noise_reasons": []
+    },
+    {
+      "guid": "bazos:https://reality.bazos.cz/inzerat/227582721/zemedelska-puda-prodej-benatky-nad-jizerou-ii-benatky-nad.php",
+      "source": "bazos",
+      "title": "Zemědělská půda, prodej, Benátky nad Jizerou II, Benátky nad: 255 475",
+      "link": "https://reality.bazos.cz/inzerat/227582721/zemedelska-puda-prodej-benatky-nad-jizerou-ii-benatky-nad.php",
+      "locality": null,
+      "price_czk": 255475,
+      "price_per_m2": null,
+      "area_m2": null,
+      "gps": null,
+      "parcel_ref": "k.ú. Staré Benátky, p.č. 1269",
+      "is_structure": false,
+      "first_seen": "2026-12-10T14:20:14.344428+00:00",
+      "noise_reasons": [
+        "zpf"
+      ]
+    },
     {
       "guid": "portaldrazeb:182ex22-22-154-ldom4",
       "source": "portaldrazeb",
@@ -57885,21 +58310,6 @@
       "noise_reasons": []
     },
     {
-      "guid": "bazos:https://reality.bazos.cz/inzerat/227025954/prodej-lesnich-pozemku-v-ku-morkuvky.php",
-      "source": "bazos",
-      "title": "Prodej lesních pozemků v k.ú. Morkůvky: 181 000",
-      "link": "https://reality.bazos.cz/inzerat/227025954/prodej-lesnich-pozemku-v-ku-morkuvky.php",
-      "locality": null,
-      "price_czk": 181000,
-      "price_per_m2": null,
-      "area_m2": null,
-      "gps": null,
-      "parcel_ref": "k.ú. Morkůvky, p.č. 706",
-      "is_structure": false,
-      "first_seen": "2026-11-27T17:00:17.225563+00:00",
-      "noise_reasons": []
-    },
-    {
       "guid": "bazos:https://reality.bazos.cz/inzerat/227026288/prodej-stavebniho-pozemku-1-518-m-morkov.php",
       "source": "bazos",
       "title": "Prodej stavebního pozemku 1 518 m² Mořkov.: Dohodou",
@@ -57927,21 +58337,6 @@
       "parcel_ref": "",
       "is_structure": false,
       "first_seen": "2026-11-27T17:00:17.153999+00:00",
-      "noise_reasons": []
-    },
-    {
-      "guid": "bazos:https://reality.bazos.cz/inzerat/227025467/prodej-lesa-491-m-bohounovice-i.php",
-      "source": "bazos",
-      "title": "Prodej lesa, 491 m², Bohouňovice I: 48 900",
-      "link": "https://reality.bazos.cz/inzerat/227025467/prodej-lesa-491-m-bohounovice-i.php",
-      "locality": null,
-      "price_czk": 48900,
-      "price_per_m2": null,
-      "area_m2": 491,
-      "gps": null,
-      "parcel_ref": "",
-      "is_structure": false,
-      "first_seen": "2026-11-27T16:40:19.125109+00:00",
       "noise_reasons": []
     },
     {
@@ -57975,21 +58370,6 @@
       "noise_reasons": [
         "zpf"
       ]
-    },
-    {
-      "guid": "house:https://reality.bazos.cz/inzerat/227024236/prodej-rodinneho-domu-190-m-podmoky.php",
-      "source": "house",
-      "title": "Prodej rodinného domu, 190 m², Podmoky: Dohodou",
-      "link": "https://reality.bazos.cz/inzerat/227024236/prodej-rodinneho-domu-190-m-podmoky.php",
-      "locality": null,
-      "price_czk": null,
-      "price_per_m2": null,
-      "area_m2": 190,
-      "gps": null,
-      "parcel_ref": "",
-      "is_structure": true,
-      "first_seen": "2026-11-27T16:00:20.909537+00:00",
-      "noise_reasons": []
     },
     {
       "guid": "bazos:https://reality.bazos.cz/inzerat/227024562/prodej-podilu-12-pole-2-807-m-svatoborice-mistrin.php",
@@ -58043,21 +58423,6 @@
       "noise_reasons": []
     },
     {
-      "guid": "bazos:https://reality.bazos.cz/inzerat/227021139/pozemek-619-m2-luka-ceska-lipa.php",
-      "source": "bazos",
-      "title": "Pozemek (619 m2) - Luka, Česká Lípa: 30 331",
-      "link": "https://reality.bazos.cz/inzerat/227021139/pozemek-619-m2-luka-ceska-lipa.php",
-      "locality": null,
-      "price_czk": 30331,
-      "price_per_m2": null,
-      "area_m2": 619,
-      "gps": null,
-      "parcel_ref": "",
-      "is_structure": false,
-      "first_seen": "2026-11-27T14:20:19.690274+00:00",
-      "noise_reasons": []
-    },
-    {
       "guid": "bazos:https://reality.bazos.cz/inzerat/227021228/pole-5-912-m-podil-33-o-vymere-1-971-m.php",
       "source": "bazos",
       "title": "Pole 5 912 m², Podíl 33 % o výměře 1 971 m²: 128 093",
@@ -58074,21 +58439,6 @@
         "co_ownership",
         "zpf"
       ]
-    },
-    {
-      "guid": "house:https://reality.bazos.cz/inzerat/227020910/prodej-rodinneho-domu-benesov-okres-blansko.php",
-      "source": "house",
-      "title": "Prodej rodinného domu, Benešov, okres Blansko: 1 200 000",
-      "link": "https://reality.bazos.cz/inzerat/227020910/prodej-rodinneho-domu-benesov-okres-blansko.php",
-      "locality": null,
-      "price_czk": 1200000,
-      "price_per_m2": null,
-      "area_m2": null,
-      "gps": null,
-      "parcel_ref": "",
-      "is_structure": true,
-      "first_seen": "2026-11-27T14:05:04.927407+00:00",
-      "noise_reasons": []
     },
     {
       "guid": "house:https://reality.bazos.cz/inzerat/227020931/rodinny-dum-pozemky-869-m.php",
@@ -58162,21 +58512,6 @@
       "noise_reasons": []
     },
     {
-      "guid": "bazos:https://reality.bazos.cz/inzerat/227020272/pozemek-392-m2-norbercany-olomouc.php",
-      "source": "bazos",
-      "title": "Pozemek (392 m2) - Norberčany, Olomouc: 72 520",
-      "link": "https://reality.bazos.cz/inzerat/227020272/pozemek-392-m2-norbercany-olomouc.php",
-      "locality": null,
-      "price_czk": 72520,
-      "price_per_m2": null,
-      "area_m2": 392,
-      "gps": null,
-      "parcel_ref": "",
-      "is_structure": false,
-      "first_seen": "2026-11-27T14:00:19.785723+00:00",
-      "noise_reasons": []
-    },
-    {
       "guid": "bazos:https://reality.bazos.cz/inzerat/227020293/prodej-komercniho-pozemku-9-291-m-cesky-tesin.php",
       "source": "bazos",
       "title": "Prodej komerčního pozemku 9 291 m², Český Těšín: 1 750",
@@ -58192,21 +58527,6 @@
       "noise_reasons": []
     },
     {
-      "guid": "bazos:https://reality.bazos.cz/inzerat/227020534/pozemek-1973-m2-vysoke-nad-jizerou-semily.php",
-      "source": "bazos",
-      "title": "Pozemek (1.973 m2) - Vysoké nad Jizerou, Semily: 69 055",
-      "link": "https://reality.bazos.cz/inzerat/227020534/pozemek-1973-m2-vysoke-nad-jizerou-semily.php",
-      "locality": null,
-      "price_czk": 69055,
-      "price_per_m2": null,
-      "area_m2": 973,
-      "gps": null,
-      "parcel_ref": "",
-      "is_structure": false,
-      "first_seen": "2026-11-27T14:00:19.744470+00:00",
-      "noise_reasons": []
-    },
-    {
       "guid": "bazos:https://reality.bazos.cz/inzerat/227020581/les-cernovice-u-tabora.php",
       "source": "bazos",
       "title": "Les Černovice u Tábora: 225 000",
@@ -58219,54 +58539,6 @@
       "parcel_ref": "",
       "is_structure": false,
       "first_seen": "2026-11-27T14:00:19.696367+00:00",
-      "noise_reasons": []
-    },
-    {
-      "guid": "bazos:https://reality.bazos.cz/inzerat/227019963/pozemky-1148-m2-vysker-semily.php",
-      "source": "bazos",
-      "title": "Pozemky (1.148 m2) - Vyskeř, Semily: 102 172",
-      "link": "https://reality.bazos.cz/inzerat/227019963/pozemky-1148-m2-vysker-semily.php",
-      "locality": null,
-      "price_czk": 102172,
-      "price_per_m2": null,
-      "area_m2": 148,
-      "gps": null,
-      "parcel_ref": "",
-      "is_structure": false,
-      "first_seen": "2026-11-27T13:40:48.950560+00:00",
-      "noise_reasons": []
-    },
-    {
-      "guid": "house:https://reality.bazos.cz/inzerat/227019422/rodinny-dum-se-zahradou.php",
-      "source": "house",
-      "title": "Rodinný dům se zahradou: Nabídněte",
-      "link": "https://reality.bazos.cz/inzerat/227019422/rodinny-dum-se-zahradou.php",
-      "locality": null,
-      "price_czk": null,
-      "price_per_m2": null,
-      "area_m2": null,
-      "gps": null,
-      "parcel_ref": "",
-      "is_structure": true,
-      "first_seen": "2026-11-27T13:20:37.099110+00:00",
-      "noise_reasons": []
-    },
-    {
-      "guid": "chata:2281267276",
-      "source": "chata",
-      "title": "Prodej chaty 15 m², pozemek 94 m² — Tábor, Jihočeský kraj",
-      "link": "https://www.sreality.cz/detail/prodej/dum/chata/tabor-tabor-maredova/2281267276",
-      "locality": null,
-      "price_czk": 850000,
-      "price_per_m2": 56667,
-      "area_m2": 15,
-      "gps": {
-        "lat": 49.401991,
-        "lon": 14.679995
-      },
-      "parcel_ref": "",
-      "is_structure": true,
-      "first_seen": "2026-11-27T13:20:36.521979+00:00",
       "noise_reasons": []
     },
     {
@@ -58288,36 +58560,6 @@
       "noise_reasons": [
         "zpf"
       ]
-    },
-    {
-      "guid": "bazos:https://reality.bazos.cz/inzerat/227018873/prodej-lesniho-pozemku-ku-kounov-u-rakovnika.php",
-      "source": "bazos",
-      "title": "Prodej lesního pozemku k.ú. Kounov u Rakovníka: 28 000",
-      "link": "https://reality.bazos.cz/inzerat/227018873/prodej-lesniho-pozemku-ku-kounov-u-rakovnika.php",
-      "locality": null,
-      "price_czk": 28000,
-      "price_per_m2": null,
-      "area_m2": null,
-      "gps": null,
-      "parcel_ref": "k.ú. Kounov u Rakovníka, p.č. 624/3",
-      "is_structure": false,
-      "first_seen": "2026-11-27T13:20:35.376797+00:00",
-      "noise_reasons": []
-    },
-    {
-      "guid": "bazos:https://reality.bazos.cz/inzerat/227019060/prodej-pozemku-ku-meceriz.php",
-      "source": "bazos",
-      "title": "Prodej pozemků k.ú. Mečeříž: 178 000",
-      "link": "https://reality.bazos.cz/inzerat/227019060/prodej-pozemku-ku-meceriz.php",
-      "locality": null,
-      "price_czk": 178000,
-      "price_per_m2": null,
-      "area_m2": null,
-      "gps": null,
-      "parcel_ref": "k.ú. Mečeříž, p.č. 152/1",
-      "is_structure": false,
-      "first_seen": "2026-11-27T13:20:35.359303+00:00",
-      "noise_reasons": []
     },
     {
       "guid": "bazos:https://reality.bazos.cz/inzerat/227019272/spekulacni-rezidencni-1-768-m-podil-50-o-vymere-884-m.php",
@@ -87399,21 +87641,6 @@
       "noise_reasons": []
     },
     {
-      "guid": "bazos:https://reality.bazos.cz/inzerat/226474009/investicni-prilezitost-u-trebice-pozemek-6-758-m-s-potenci.php",
-      "source": "bazos",
-      "title": "INVESTIČNÍ PŘÍLEŽITOST U TŘEBÍČE POZEMEK 6 758 m² S POTENCI: V textu",
-      "link": "https://reality.bazos.cz/inzerat/226474009/investicni-prilezitost-u-trebice-pozemek-6-758-m-s-potenci.php",
-      "locality": null,
-      "price_czk": null,
-      "price_per_m2": null,
-      "area_m2": 6758,
-      "gps": null,
-      "parcel_ref": "",
-      "is_structure": false,
-      "first_seen": "2026-11-15T16:20:13.980415+00:00",
-      "noise_reasons": []
-    },
-    {
       "guid": "sreality:395079756",
       "source": "sreality",
       "title": "Prodej pole 1044 m² — Brno, Brno-město, Jihomoravský kraj",
@@ -87521,21 +87748,6 @@
       "parcel_ref": "",
       "is_structure": true,
       "first_seen": "2026-11-15T13:20:17.737549+00:00",
-      "noise_reasons": []
-    },
-    {
-      "guid": "bazos:https://reality.bazos.cz/inzerat/226465554/stavebny-pozemok-v-parnici.php",
-      "source": "bazos",
-      "title": "🏡 Stavebný pozemok v Párnici: V textu",
-      "link": "https://reality.bazos.cz/inzerat/226465554/stavebny-pozemok-v-parnici.php",
-      "locality": null,
-      "price_czk": null,
-      "price_per_m2": null,
-      "area_m2": null,
-      "gps": null,
-      "parcel_ref": "",
-      "is_structure": false,
-      "first_seen": "2026-11-15T12:40:14.094122+00:00",
       "noise_reasons": []
     },
     {
@@ -124996,7 +125208,7 @@
       "title": "Prodej zahrady 368 m² — Nezabudice, Rakovník, Středočeský kraj",
       "link": "https://www.sreality.cz/detail/prodej/pozemek/zahrada/nezabudice-nezabudice-/952107084",
       "locality": null,
-      "price_czk": 249000,
+      "price_czk": 224000,
       "price_per_m2": 812,
       "area_m2": 368,
       "gps": {
@@ -166721,21 +166933,6 @@
       "noise_reasons": []
     },
     {
-      "guid": "bazos:https://reality.bazos.cz/inzerat/225406235/prodej-stavebniho-pozemku.php",
-      "source": "bazos",
-      "title": "Prodej stavebního pozemku: V textu",
-      "link": "https://reality.bazos.cz/inzerat/225406235/prodej-stavebniho-pozemku.php",
-      "locality": null,
-      "price_czk": null,
-      "price_per_m2": null,
-      "area_m2": null,
-      "gps": null,
-      "parcel_ref": "",
-      "is_structure": false,
-      "first_seen": "2026-10-21T21:40:17.637900+00:00",
-      "noise_reasons": []
-    },
-    {
       "guid": "chata:621346892",
       "source": "chata",
       "title": "Prodej chaty 20 m², pozemek 400 m² — Chomutov, Ústecký kraj",
@@ -206602,83 +206799,6 @@
       "noise_reasons": []
     },
     {
-      "guid": "bazos:https://reality.bazos.cz/inzerat/224872943/prodej-stavebniho-pozemku.php",
-      "source": "bazos",
-      "title": "Prodej stavebního pozemku: Nabídněte",
-      "link": "https://reality.bazos.cz/inzerat/224872943/prodej-stavebniho-pozemku.php",
-      "locality": null,
-      "price_czk": null,
-      "price_per_m2": null,
-      "area_m2": null,
-      "gps": null,
-      "parcel_ref": "",
-      "is_structure": false,
-      "first_seen": "2026-10-09T18:40:27.015039+00:00",
-      "noise_reasons": []
-    },
-    {
-      "guid": "bazos:https://reality.bazos.cz/inzerat/224872721/orna-puda-lipova-u-prerova.php",
-      "source": "bazos",
-      "title": "Orná půda - Lipová u Přerova: Nabídněte",
-      "link": "https://reality.bazos.cz/inzerat/224872721/orna-puda-lipova-u-prerova.php",
-      "locality": null,
-      "price_czk": null,
-      "price_per_m2": null,
-      "area_m2": null,
-      "gps": null,
-      "parcel_ref": "",
-      "is_structure": false,
-      "first_seen": "2026-10-09T18:20:23.892964+00:00",
-      "noise_reasons": [
-        "zpf"
-      ]
-    },
-    {
-      "guid": "bazos:https://reality.bazos.cz/inzerat/224871333/valasske-mezirici-obec-police-povoleni-k-vystavbe-v-cene.php",
-      "source": "bazos",
-      "title": "Valašské Meziříčí - obec Police povolení k výstavbě v ceně: Dohodou",
-      "link": "https://reality.bazos.cz/inzerat/224871333/valasske-mezirici-obec-police-povoleni-k-vystavbe-v-cene.php",
-      "locality": null,
-      "price_czk": null,
-      "price_per_m2": null,
-      "area_m2": null,
-      "gps": null,
-      "parcel_ref": "",
-      "is_structure": false,
-      "first_seen": "2026-10-09T17:40:16.954637+00:00",
-      "noise_reasons": []
-    },
-    {
-      "guid": "bazos:https://reality.bazos.cz/inzerat/224871363/prodej-stavebniho-pozemku-3988m2.php",
-      "source": "bazos",
-      "title": "Prodej stavebního pozemku 3988m2: Dohodou",
-      "link": "https://reality.bazos.cz/inzerat/224871363/prodej-stavebniho-pozemku-3988m2.php",
-      "locality": null,
-      "price_czk": null,
-      "price_per_m2": null,
-      "area_m2": 3988,
-      "gps": null,
-      "parcel_ref": "",
-      "is_structure": false,
-      "first_seen": "2026-10-09T17:40:16.890476+00:00",
-      "noise_reasons": []
-    },
-    {
-      "guid": "bazos:https://reality.bazos.cz/inzerat/224868918/pozemek-chrast.php",
-      "source": "bazos",
-      "title": "Pozemek Chrast: 399 900",
-      "link": "https://reality.bazos.cz/inzerat/224868918/pozemek-chrast.php",
-      "locality": null,
-      "price_czk": 399900,
-      "price_per_m2": null,
-      "area_m2": null,
-      "gps": null,
-      "parcel_ref": "",
-      "is_structure": false,
-      "first_seen": "2026-10-09T16:20:24.288253+00:00",
-      "noise_reasons": []
-    },
-    {
       "guid": "sreality:2151485516",
       "source": "sreality",
       "title": "Prodej pole 5123 m² — Rokytnice nad Rokytnou, Třebíč, Kraj Vysočina",
@@ -213747,51 +213867,6 @@
       "noise_reasons": []
     },
     {
-      "guid": "house:https://reality.bazos.cz/inzerat/224409969/prodej-domyrodinny-268-m2-33023-uherce-plzen-sever-id.php",
-      "source": "house",
-      "title": "Prodej, domy/rodinný, 268 m2, 33023 Úherce, Plzeň-sever [ID : Dohodou",
-      "link": "https://reality.bazos.cz/inzerat/224409969/prodej-domyrodinny-268-m2-33023-uherce-plzen-sever-id.php",
-      "locality": null,
-      "price_czk": null,
-      "price_per_m2": null,
-      "area_m2": 268,
-      "gps": null,
-      "parcel_ref": "",
-      "is_structure": true,
-      "first_seen": "2026-09-28T23:00:26.655537+00:00",
-      "noise_reasons": []
-    },
-    {
-      "guid": "bazos:https://reality.bazos.cz/inzerat/224409968/pozemek-pro-rybare-u-labe.php",
-      "source": "bazos",
-      "title": "Pozemek pro rybare u labe.: 123",
-      "link": "https://reality.bazos.cz/inzerat/224409968/pozemek-pro-rybare-u-labe.php",
-      "locality": null,
-      "price_czk": 123,
-      "price_per_m2": null,
-      "area_m2": null,
-      "gps": null,
-      "parcel_ref": "",
-      "is_structure": false,
-      "first_seen": "2026-09-28T23:00:25.214437+00:00",
-      "noise_reasons": []
-    },
-    {
-      "guid": "bazos:https://reality.bazos.cz/inzerat/224410233/prodej-pozemku-k-bydleni-1078-m-vidce.php",
-      "source": "bazos",
-      "title": "Prodej pozemku k bydlení, 1078 m², Vidče: Dohodou",
-      "link": "https://reality.bazos.cz/inzerat/224410233/prodej-pozemku-k-bydleni-1078-m-vidce.php",
-      "locality": null,
-      "price_czk": null,
-      "price_per_m2": null,
-      "area_m2": 1078,
-      "gps": null,
-      "parcel_ref": "",
-      "is_structure": false,
-      "first_seen": "2026-09-28T23:00:25.154153+00:00",
-      "noise_reasons": []
-    },
-    {
       "guid": "chata:3145801804",
       "source": "chata",
       "title": "Prodej chaty 20 m², pozemek 22 m² — Chyňava, Beroun, Středočeský kraj",
@@ -219346,24 +219421,6 @@
       "noise_reasons": [
         "zpf"
       ]
-    },
-    {
-      "guid": "sreality:1360212044",
-      "source": "sreality",
-      "title": "Prodej zahrady 895 m² — Litobratřice, Znojmo, Jihomoravský kraj",
-      "link": "https://www.sreality.cz/detail/prodej/pozemek/zahrada/litobratrice-litobratrice-/1360212044",
-      "locality": null,
-      "price_czk": 67125,
-      "price_per_m2": 75,
-      "area_m2": 895,
-      "gps": {
-        "lat": 48.8846,
-        "lon": 16.4086
-      },
-      "parcel_ref": "",
-      "is_structure": false,
-      "first_seen": "2026-09-08T12:40:20.728906+00:00",
-      "noise_reasons": []
     },
     {
       "guid": "sreality:18034764",

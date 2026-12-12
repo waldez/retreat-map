@@ -89148,35 +89148,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.222337,
-          49.717826
-        ]
-      },
-      "properties": {
-        "title": "Spekulační - stát 982 m²: 147 300",
-        "price": 147300,
-        "price_label": "147 300 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/226034795/spekulacni-stat-982-m.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=13.222337&y=49.717826&z=17&source=coor&id=13.222337,49.717826",
-        "link": "https://reality.bazos.cz/inzerat/226034795/spekulacni-stat-982-m.php",
-        "verdict": "primary_candidate",
-        "suitability_tier": "primary_candidate",
-        "pin_color": "#2e7d32",
-        "marker-color": "#2e7d32",
-        "flags": [
-          "FLOOD_HAZARD",
-          "LOW_CONFIDENCE_LOCATION",
-          "SMALL_PLOT"
-        ],
-        "druh_pozemku": "ostatní plocha"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           18.046537,
           49.537373
         ]
@@ -144836,6 +144807,34 @@
         "guid": "sreality:566583372",
         "mapy_url": "https://mapy.cz/zakladni?x=15.200567&y=50.028136&z=17&source=coor&id=15.200567,50.028136",
         "link": "https://www.sreality.cz/detail/prodej/pozemek/pole/kolin-kolin-/566583372"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.582785,
+          50.006853
+        ]
+      },
+      "properties": {
+        "title": "Prodej lesa 4546 m² — Břežany, Rakovník, Středočeský kraj",
+        "price": 34000,
+        "price_label": "34 000 Kč",
+        "source": "sreality",
+        "guid": "sreality:95772748",
+        "mapy_url": "https://mapy.cz/zakladni?x=13.582785&y=50.006853&z=17&source=coor&id=13.582785,50.006853",
+        "link": "https://www.sreality.cz/detail/prodej/pozemek/les/brezany-brezany-/95772748",
+        "verdict": "primary_candidate",
+        "suitability_tier": "primary_candidate",
+        "pin_color": "#2e7d32",
+        "marker-color": "#2e7d32",
+        "flags": [
+          "LOW_CONFIDENCE_LOCATION",
+          "DRUH_CONTRADICTS_TITLE"
+        ],
+        "druh_pozemku": "zastavěná plocha a nádvoří"
       }
     }
   ]

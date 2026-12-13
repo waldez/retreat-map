@@ -105429,33 +105429,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.316384,
-          49.668156
-        ]
-      },
-      "properties": {
-        "title": "Prodej lesa 7978 m² — Bělkovice-Lašťany, Olomouc, Olomoucký kraj",
-        "price": 250000,
-        "price_label": "250 000 Kč",
-        "source": "sreality",
-        "guid": "sreality:2758897740",
-        "mapy_url": "https://mapy.cz/zakladni?x=17.316384&y=49.668156&z=17&source=coor&id=17.316384,49.668156",
-        "link": "https://www.sreality.cz/detail/prodej/pozemek/les/belkovice-lastany-belkovice-lastany-/2758897740",
-        "verdict": "primary_candidate",
-        "suitability_tier": "primary_candidate",
-        "pin_color": "#2e7d32",
-        "marker-color": "#2e7d32",
-        "flags": [
-          "PIN_HIT_COMMON_LAND"
-        ],
-        "druh_pozemku": "ostatní plocha"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           15.550728,
           49.40833
         ]
@@ -143141,6 +143114,81 @@
           "LIKELY_NONBUILDABLE"
         ],
         "druh_pozemku": "lesní pozemek"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.433253,
+          50.38614
+        ]
+      },
+      "properties": {
+        "title": "Pole 7 064 m², Podíl 33 % o výměře 2 355 m²: 95 364",
+        "price": 95364,
+        "price_label": "95 364 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/227679936/pole-7-064-m-podil-33-o-vymere-2-355-m.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=15.433253&y=50.38614&z=17&source=coor&id=15.433253,50.38614",
+        "link": "https://reality.bazos.cz/inzerat/227679936/pole-7-064-m-podil-33-o-vymere-2-355-m.php"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.396633,
+          50.086409
+        ]
+      },
+      "properties": {
+        "title": "Les 10 736 m², Podíl 25 % o výměře 2 684 m²: 61 079",
+        "price": 61079,
+        "price_label": "61 079 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/227679917/les-10-736-m-podil-25-o-vymere-2-684-m.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=15.396633&y=50.086409&z=17&source=coor&id=15.396633,50.086409",
+        "link": "https://reality.bazos.cz/inzerat/227679917/les-10-736-m-podil-25-o-vymere-2-684-m.php",
+        "verdict": "secondary",
+        "suitability_tier": "secondary",
+        "pin_color": "#f9a825",
+        "marker-color": "#f9a825",
+        "flags": [
+          "SECONDARY_ONLY",
+          "CO_OWNERSHIP",
+          "LIKELY_NONBUILDABLE"
+        ],
+        "druh_pozemku": "lesní pozemek"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.616609,
+          49.156435
+        ]
+      },
+      "properties": {
+        "title": "Spekulační - komerční a ostatní 3 111 m²: 88 197",
+        "price": 88197,
+        "price_label": "88 197 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/227679898/spekulacni-komercni-a-ostatni-3-111-m.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=17.616609&y=49.156435&z=17&source=coor&id=17.616609,49.156435",
+        "link": "https://reality.bazos.cz/inzerat/227679898/spekulacni-komercni-a-ostatni-3-111-m.php",
+        "verdict": "primary_conditional",
+        "suitability_tier": "primary_conditional",
+        "pin_color": "#1565c0",
+        "marker-color": "#1565c0",
+        "flags": [
+          "LIKELY_NONBUILDABLE"
+        ],
+        "druh_pozemku": "trvalý travní porost"
       }
     }
   ]

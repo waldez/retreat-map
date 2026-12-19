@@ -147258,6 +147258,55 @@
         ],
         "druh_pozemku": "orná půda"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.887942,
+          49.512997
+        ]
+      },
+      "properties": {
+        "title": "Prodej louky 6357 m² — Lipová, Prostějov, Olomoucký kraj",
+        "price": 379000,
+        "price_label": "379 000 Kč",
+        "source": "sreality",
+        "guid": "sreality:1061531724",
+        "mapy_url": "https://mapy.cz/zakladni?x=16.887942&y=49.512997&z=17&source=coor&id=16.887942,49.512997",
+        "link": "https://www.sreality.cz/detail/prodej/pozemek/louka/lipova-lipova-/1061531724"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.256943,
+          49.032879
+        ]
+      },
+      "properties": {
+        "title": "Prodám 1/4 podíl na pozemku – vinice, Hostějov (parc. č. 546: 18 000",
+        "price": 18000,
+        "price_label": "18 000 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/227939540/prodam-14-podil-na-pozemku-vinice-hostejov-parc-c-546.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=17.256943&y=49.032879&z=17&source=coor&id=17.256943,49.032879",
+        "link": "https://reality.bazos.cz/inzerat/227939540/prodam-14-podil-na-pozemku-vinice-hostejov-parc-c-546.php",
+        "verdict": "primary_conditional",
+        "suitability_tier": "primary_conditional",
+        "pin_color": "#1565c0",
+        "marker-color": "#1565c0",
+        "flags": [
+          "NARROW_PLOT",
+          "ZPF_SOIL",
+          "CO_OWNERSHIP",
+          "LIKELY_NONBUILDABLE"
+        ],
+        "druh_pozemku": "vinice"
+      }
     }
   ]
 }

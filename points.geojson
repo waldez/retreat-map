@@ -148772,6 +148772,81 @@
         ],
         "druh_pozemku": "orná půda"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.907024,
+          50.459347
+        ]
+      },
+      "properties": {
+        "title": "Prodej louky 6844 m² — Bítouchov – Dalešice, Mladá Boleslav, Středočeský kraj",
+        "price": 232696,
+        "price_label": "232 696 Kč",
+        "source": "sreality",
+        "guid": "sreality:492720204",
+        "mapy_url": "https://mapy.cz/zakladni?x=14.907024&y=50.459347&z=17&source=coor&id=14.907024,50.459347",
+        "link": "https://www.sreality.cz/detail/prodej/pozemek/louka/bitouchov-dalesice-/492720204"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.668759,
+          49.543636
+        ]
+      },
+      "properties": {
+        "title": "Prodej pozemku k.ú. Čížkov u Blovic (3): 269 000",
+        "price": 269000,
+        "price_label": "269 000 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/228070718/prodej-pozemku-ku-cizkov-u-blovic-3.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=13.668759&y=49.543636&z=17&source=coor&id=13.668759,49.543636",
+        "link": "https://reality.bazos.cz/inzerat/228070718/prodej-pozemku-ku-cizkov-u-blovic-3.php",
+        "verdict": "primary_conditional",
+        "suitability_tier": "primary_conditional",
+        "pin_color": "#1565c0",
+        "marker-color": "#1565c0",
+        "flags": [
+          "LIKELY_NONBUILDABLE"
+        ],
+        "druh_pozemku": "trvalý travní porost"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.962062,
+          49.208936
+        ]
+      },
+      "properties": {
+        "title": "Prodej lesních pozemků k.ú. Kožichovice: 373 000",
+        "price": 373000,
+        "price_label": "373 000 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/228071757/prodej-lesnich-pozemku-ku-kozichovice.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=15.962062&y=49.208936&z=17&source=coor&id=15.962062,49.208936",
+        "link": "https://reality.bazos.cz/inzerat/228071757/prodej-lesnich-pozemku-ku-kozichovice.php",
+        "verdict": "secondary",
+        "suitability_tier": "secondary",
+        "pin_color": "#f9a825",
+        "marker-color": "#f9a825",
+        "flags": [
+          "RADON_HIGH",
+          "SECONDARY_ONLY",
+          "LIKELY_NONBUILDABLE"
+        ],
+        "druh_pozemku": "lesní pozemek"
+      }
     }
   ]
 }

@@ -30009,6 +30009,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          17.355594,
+          49.874302
+        ]
+      },
+      "properties": {
+        "title": "Prodej rodinného domu 175 m², pozemek 544 m² — Ryžoviště, Bruntál, Moravskoslezský kraj",
+        "price": 1250000,
+        "price_label": "1 250 000 Kč",
+        "source": "house",
+        "guid": "house:2145505356",
+        "mapy_url": "https://mapy.cz/zakladni?x=17.355594&y=49.874302&z=17&source=coor&id=17.355594,49.874302",
+        "link": "https://www.sreality.cz/detail/prodej/dum/rodinny/ryzoviste-ryzoviste-tovarni/2145505356",
+        "verdict": "primary_candidate",
+        "suitability_tier": "primary_candidate",
+        "pin_color": "#2e7d32",
+        "marker-color": "#2e7d32",
+        "flags": [
+          "SMALL_PLOT"
+        ],
+        "druh_pozemku": "zastavěná plocha a nádvoří"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.945412,
           50.163425
         ]
@@ -123470,34 +123497,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.799299,
-          49.098509
-        ]
-      },
-      "properties": {
-        "title": "Prodej lesních pozemků k.ú. Spůle u Čkyně: 152 000",
-        "price": 152000,
-        "price_label": "152 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/227531713/prodej-lesnich-pozemku-ku-spule-u-ckyne.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=13.799299&y=49.098509&z=17&source=coor&id=13.799299,49.098509",
-        "link": "https://reality.bazos.cz/inzerat/227531713/prodej-lesnich-pozemku-ku-spule-u-ckyne.php",
-        "verdict": "secondary",
-        "suitability_tier": "secondary",
-        "pin_color": "#f9a825",
-        "marker-color": "#f9a825",
-        "flags": [
-          "SECONDARY_ONLY",
-          "LIKELY_NONBUILDABLE"
-        ],
-        "druh_pozemku": "lesní pozemek"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           14.359181,
           49.809465
         ]
@@ -148844,6 +148843,36 @@
           "RADON_HIGH",
           "SECONDARY_ONLY",
           "LIKELY_NONBUILDABLE"
+        ],
+        "druh_pozemku": "lesní pozemek"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.536251,
+          50.724501
+        ]
+      },
+      "properties": {
+        "title": "Prodej lesního pozemku k.ú. Častolovice u České Lípy: 203 000",
+        "price": 203000,
+        "price_label": "203 000 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/228074418/prodej-lesniho-pozemku-ku-castolovice-u-ceske-lipy.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=14.536251&y=50.724501&z=17&source=coor&id=14.536251,50.724501",
+        "link": "https://reality.bazos.cz/inzerat/228074418/prodej-lesniho-pozemku-ku-castolovice-u-ceske-lipy.php",
+        "verdict": "secondary",
+        "suitability_tier": "secondary",
+        "pin_color": "#f9a825",
+        "marker-color": "#f9a825",
+        "flags": [
+          "POOR_ACCESS",
+          "SECONDARY_ONLY",
+          "LIKELY_NONBUILDABLE",
+          "CO_OWNERSHIP"
         ],
         "druh_pozemku": "lesní pozemek"
       }

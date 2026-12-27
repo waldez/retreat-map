@@ -16851,8 +16851,8 @@
       },
       "properties": {
         "title": "Prodej rodinného domu 117 m², pozemek 189 m² — Písek, Frýdek-Místek, Moravskoslezský kraj",
-        "price": 700000,
-        "price_label": "700 000 Kč",
+        "price": 600000,
+        "price_label": "600 000 Kč",
         "source": "house",
         "guid": "house:809730124",
         "mapy_url": "https://mapy.cz/zakladni?x=18.802315&y=49.559245&z=17&source=coor&id=18.802315,49.559245",
@@ -79551,6 +79551,36 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.869693,
+          50.212652
+        ]
+      },
+      "properties": {
+        "title": "Spekulační - komerční a ostatní 9 573 m², Podíl 50 % o výměř: 224 966",
+        "price": 302485,
+        "price_label": "302 485 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/226041324/spekulacni-komercni-a-ostatni-9-573-m-podil-50-o-vymer.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=15.869693&y=50.212652&z=17&source=coor&id=15.869693,50.212652",
+        "link": "https://reality.bazos.cz/inzerat/226041324/spekulacni-komercni-a-ostatni-9-573-m-podil-50-o-vymer.php",
+        "verdict": "avoid",
+        "suitability_tier": "avoid",
+        "pin_color": "#c62828",
+        "marker-color": "#c62828",
+        "flags": [
+          "PROTECTED_AREA",
+          "ZPF_SOIL",
+          "AVOID",
+          "CO_OWNERSHIP"
+        ],
+        "druh_pozemku": "vodní plocha"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.235542,
           50.300356
         ]
@@ -105095,6 +105125,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          16.201556,
+          49.368403
+        ]
+      },
+      "properties": {
+        "title": "Prodej pole 8481 m² — Milešín, Žďár nad Sázavou, Kraj Vysočina",
+        "price": 432531,
+        "price_label": "432 531 Kč",
+        "source": "sreality",
+        "guid": "sreality:2771345484",
+        "mapy_url": "https://mapy.cz/zakladni?x=16.201556&y=49.368403&z=17&source=coor&id=16.201556,49.368403",
+        "link": "https://www.sreality.cz/detail/prodej/pozemek/pole/milesin-milesin-/2771345484"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.870778,
           50.003607
         ]
@@ -106706,37 +106755,6 @@
           "ENCUMBRANCE"
         ],
         "druh_pozemku": "orná půda"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.171431,
-          50.32487
-        ]
-      },
-      "properties": {
-        "title": "Prodej pozemku 3202 m² — Rožďalovice - Hasina, Středočeský kraj",
-        "price": 144200,
-        "price_label": "144 200 Kč",
-        "source": "bezrealitky",
-        "guid": "bezrealitky:1095311",
-        "mapy_url": "https://mapy.cz/zakladni?x=15.171431&y=50.32487&z=17&source=coor&id=15.171431,50.32487",
-        "link": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1095311-nabidka-prodej-pozemku-rozdalovice",
-        "verdict": "primary_conditional",
-        "suitability_tier": "primary_conditional",
-        "pin_color": "#1565c0",
-        "marker-color": "#1565c0",
-        "flags": [
-          "ZPF_SOIL",
-          "LOW_CONFIDENCE_LOCATION",
-          "LIKELY_NONBUILDABLE",
-          "CO_OWNERSHIP",
-          "ENCUMBRANCE"
-        ],
-        "druh_pozemku": "trvalý travní porost"
       }
     },
     {
@@ -123341,35 +123359,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.799685,
-          49.405033
-        ]
-      },
-      "properties": {
-        "title": "Lesní pozemek Vrbno: 8 150",
-        "price": 8150,
-        "price_label": "8 150 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/227752184/lesni-pozemek-vrbno.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=13.799685&y=49.405033&z=17&source=coor&id=13.799685,49.405033",
-        "link": "https://reality.bazos.cz/inzerat/227752184/lesni-pozemek-vrbno.php",
-        "verdict": "secondary",
-        "suitability_tier": "secondary",
-        "pin_color": "#f9a825",
-        "marker-color": "#f9a825",
-        "flags": [
-          "RADON_HIGH",
-          "SECONDARY_ONLY",
-          "PRICE_UNIT_UNKNOWN"
-        ],
-        "druh_pozemku": "lesní pozemek"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           15.660512,
           49.981494
         ]
@@ -123458,34 +123447,6 @@
         "guid": "sreality:3364118604",
         "mapy_url": "https://mapy.cz/zakladni?x=17.027554&y=49.406449&z=17&source=coor&id=17.027554,49.406449",
         "link": "https://www.sreality.cz/detail/prodej/pozemek/pole/myslejovice-myslejovice-/3364118604"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.807624,
-          49.403341
-        ]
-      },
-      "properties": {
-        "title": "Prodej lesa 1090 m² — Kadov – Vrbno, Strakonice, Jihočeský kraj",
-        "price": 8150,
-        "price_label": "8 150 Kč",
-        "source": "sreality",
-        "guid": "sreality:4286865484",
-        "mapy_url": "https://mapy.cz/zakladni?x=13.807624&y=49.403341&z=17&source=coor&id=13.807624,49.403341",
-        "link": "https://www.sreality.cz/detail/prodej/pozemek/les/kadov-vrbno-/4286865484",
-        "verdict": "primary_candidate",
-        "suitability_tier": "primary_candidate",
-        "pin_color": "#2e7d32",
-        "marker-color": "#2e7d32",
-        "flags": [
-          "RADON_HIGH",
-          "DRUH_CONTRADICTS_TITLE"
-        ],
-        "druh_pozemku": "zastavěná plocha a nádvoří"
       }
     },
     {
@@ -123724,60 +123685,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.304851,
-          50.668469
-        ]
-      },
-      "properties": {
-        "title": "Louka, prodej, Jílové u Držkova, Jablonec nad Nisou: 320 128",
-        "price": 320128,
-        "price_label": "320 128 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/227753987/louka-prodej-jilove-u-drzkova-jablonec-nad-nisou.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=15.304851&y=50.668469&z=17&source=coor&id=15.304851,50.668469",
-        "link": "https://reality.bazos.cz/inzerat/227753987/louka-prodej-jilove-u-drzkova-jablonec-nad-nisou.php",
-        "verdict": "primary_conditional",
-        "suitability_tier": "primary_conditional",
-        "pin_color": "#1565c0",
-        "marker-color": "#1565c0",
-        "flags": [
-          "LIKELY_NONBUILDABLE"
-        ],
-        "druh_pozemku": "trvalý travní porost"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.308587,
-          50.675322
-        ]
-      },
-      "properties": {
-        "title": "Louka, prodej, Jílové u Držkova, Jablonec nad Nisou: 251 421",
-        "price": 251421,
-        "price_label": "251 421 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/227753975/louka-prodej-jilove-u-drzkova-jablonec-nad-nisou.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=15.308587&y=50.675322&z=17&source=coor&id=15.308587,50.675322",
-        "link": "https://reality.bazos.cz/inzerat/227753975/louka-prodej-jilove-u-drzkova-jablonec-nad-nisou.php",
-        "verdict": "primary_conditional",
-        "suitability_tier": "primary_conditional",
-        "pin_color": "#1565c0",
-        "marker-color": "#1565c0",
-        "flags": [
-          "LIKELY_NONBUILDABLE"
-        ],
-        "druh_pozemku": "trvalý travní porost"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           14.32246,
           50.460068
         ]
@@ -123892,540 +123799,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.009997,
-          50.481304
-        ]
-      },
-      "properties": {
-        "title": "Prodej stavebního pozemku 1544 m² — Libňatov, Trutnov, Královéhradecký kraj",
-        "price": 399000,
-        "price_label": "399 000 Kč",
-        "source": "sreality",
-        "guid": "sreality:162779212",
-        "mapy_url": "https://mapy.cz/zakladni?x=16.009997&y=50.481304&z=17&source=coor&id=16.009997,50.481304",
-        "link": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/libnatov-libnatov-/162779212",
-        "verdict": "primary_conditional",
-        "suitability_tier": "primary_conditional",
-        "pin_color": "#1565c0",
-        "marker-color": "#1565c0",
-        "druh_pozemku": "trvalý travní porost"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          17.175036,
-          49.168105
-        ]
-      },
-      "properties": {
-        "title": "Prodej lesních pozemků k.ú. Malínky: 110 000",
-        "price": 110000,
-        "price_label": "110 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/227755923/prodej-lesnich-pozemku-ku-malinky.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=17.175036&y=49.168105&z=17&source=coor&id=17.175036,49.168105",
-        "link": "https://reality.bazos.cz/inzerat/227755923/prodej-lesnich-pozemku-ku-malinky.php",
-        "verdict": "secondary",
-        "suitability_tier": "secondary",
-        "pin_color": "#f9a825",
-        "marker-color": "#f9a825",
-        "flags": [
-          "SECONDARY_ONLY",
-          "LIKELY_NONBUILDABLE",
-          "CO_OWNERSHIP"
-        ],
-        "druh_pozemku": "lesní pozemek"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          17.190773,
-          48.972344
-        ]
-      },
-      "properties": {
-        "title": "Prodej lesních pozemků k.ú. Vracov: 155 000",
-        "price": 155000,
-        "price_label": "155 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/227755921/prodej-lesnich-pozemku-ku-vracov.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=17.190773&y=48.972344&z=17&source=coor&id=17.190773,48.972344",
-        "link": "https://reality.bazos.cz/inzerat/227755921/prodej-lesnich-pozemku-ku-vracov.php",
-        "verdict": "secondary",
-        "suitability_tier": "secondary",
-        "pin_color": "#f9a825",
-        "marker-color": "#f9a825",
-        "flags": [
-          "SECONDARY_ONLY",
-          "LIKELY_NONBUILDABLE"
-        ],
-        "druh_pozemku": "lesní pozemek"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.669926,
-          50.360778
-        ]
-      },
-      "properties": {
-        "title": "Prodám lesní pozemky v katastrálním území Radouň: 114 000",
-        "price": 114000,
-        "price_label": "114 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/227755917/prodam-lesni-pozemky-v-katastralnim-uzemi-radoun.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=14.669926&y=50.360778&z=17&source=coor&id=14.669926,50.360778",
-        "link": "https://reality.bazos.cz/inzerat/227755917/prodam-lesni-pozemky-v-katastralnim-uzemi-radoun.php",
-        "verdict": "secondary",
-        "suitability_tier": "secondary",
-        "pin_color": "#f9a825",
-        "marker-color": "#f9a825",
-        "flags": [
-          "SECONDARY_ONLY",
-          "LIKELY_NONBUILDABLE"
-        ],
-        "druh_pozemku": "lesní pozemek"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.863471,
-          50.345054
-        ]
-      },
-      "properties": {
-        "title": "Prodej lesních pozemků k.ú. Brodce nad Jizerou: 210 000",
-        "price": 210000,
-        "price_label": "210 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/227756420/prodej-lesnich-pozemku-ku-brodce-nad-jizerou.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=14.863471&y=50.345054&z=17&source=coor&id=14.863471,50.345054",
-        "link": "https://reality.bazos.cz/inzerat/227756420/prodej-lesnich-pozemku-ku-brodce-nad-jizerou.php",
-        "verdict": "secondary",
-        "suitability_tier": "secondary",
-        "pin_color": "#f9a825",
-        "marker-color": "#f9a825",
-        "flags": [
-          "SECONDARY_ONLY",
-          "LIKELY_NONBUILDABLE"
-        ],
-        "druh_pozemku": "lesní pozemek"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          17.885024,
-          49.880435
-        ]
-      },
-      "properties": {
-        "title": "Prodej lesního pozemku k.ú. Branka u Opavy: 249 000",
-        "price": 249000,
-        "price_label": "249 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/227756417/prodej-lesniho-pozemku-ku-branka-u-opavy.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=17.885024&y=49.880435&z=17&source=coor&id=17.885024,49.880435",
-        "link": "https://reality.bazos.cz/inzerat/227756417/prodej-lesniho-pozemku-ku-branka-u-opavy.php",
-        "verdict": "secondary",
-        "suitability_tier": "secondary",
-        "pin_color": "#f9a825",
-        "marker-color": "#f9a825",
-        "flags": [
-          "SECONDARY_ONLY",
-          "LIKELY_NONBUILDABLE"
-        ],
-        "druh_pozemku": "lesní pozemek"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.631293,
-          50.077918
-        ]
-      },
-      "properties": {
-        "title": "Prodej lesního pozemku k.ú. Neratov: 358 000",
-        "price": 358000,
-        "price_label": "358 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/227756412/prodej-lesniho-pozemku-ku-neratov.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=15.631293&y=50.077918&z=17&source=coor&id=15.631293,50.077918",
-        "link": "https://reality.bazos.cz/inzerat/227756412/prodej-lesniho-pozemku-ku-neratov.php",
-        "verdict": "secondary",
-        "suitability_tier": "secondary",
-        "pin_color": "#f9a825",
-        "marker-color": "#f9a825",
-        "flags": [
-          "SECONDARY_ONLY",
-          "LIKELY_NONBUILDABLE"
-        ],
-        "druh_pozemku": "lesní pozemek"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.063878,
-          50.04042
-        ]
-      },
-      "properties": {
-        "title": "Prodej lesního pozemku k.ú. Blinka: 64 000",
-        "price": 64000,
-        "price_label": "64 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/227756399/prodej-lesniho-pozemku-ku-blinka.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=15.063878&y=50.04042&z=17&source=coor&id=15.063878,50.04042",
-        "link": "https://reality.bazos.cz/inzerat/227756399/prodej-lesniho-pozemku-ku-blinka.php",
-        "verdict": "secondary",
-        "suitability_tier": "secondary",
-        "pin_color": "#f9a825",
-        "marker-color": "#f9a825",
-        "flags": [
-          "SECONDARY_ONLY",
-          "LIKELY_NONBUILDABLE"
-        ],
-        "druh_pozemku": "lesní pozemek"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          17.026531,
-          49.957389
-        ]
-      },
-      "properties": {
-        "title": "Prodej pozemku k.ú. Nový Malín: 206 000",
-        "price": 206000,
-        "price_label": "206 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/227756273/prodej-pozemku-ku-novy-malin.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=17.026531&y=49.957389&z=17&source=coor&id=17.026531,49.957389",
-        "link": "https://reality.bazos.cz/inzerat/227756273/prodej-pozemku-ku-novy-malin.php",
-        "verdict": "secondary",
-        "suitability_tier": "secondary",
-        "pin_color": "#f9a825",
-        "marker-color": "#f9a825",
-        "flags": [
-          "ZPF_SOIL",
-          "SECONDARY_ONLY",
-          "LIKELY_NONBUILDABLE"
-        ],
-        "druh_pozemku": "lesní pozemek"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          17.747763,
-          49.456652
-        ]
-      },
-      "properties": {
-        "title": "Prodej pozemku k.ú. Všechovice: 52 000",
-        "price": 52000,
-        "price_label": "52 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/227756270/prodej-pozemku-ku-vsechovice.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=17.747763&y=49.456652&z=17&source=coor&id=17.747763,49.456652",
-        "link": "https://reality.bazos.cz/inzerat/227756270/prodej-pozemku-ku-vsechovice.php",
-        "verdict": "primary_conditional",
-        "suitability_tier": "primary_conditional",
-        "pin_color": "#1565c0",
-        "marker-color": "#1565c0",
-        "flags": [
-          "LIKELY_NONBUILDABLE",
-          "CO_OWNERSHIP"
-        ],
-        "druh_pozemku": "orná půda"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.858947,
-          49.542014
-        ]
-      },
-      "properties": {
-        "title": "Prodej pozemku k.ú. Labutice (3): 173 000",
-        "price": 173000,
-        "price_label": "173 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/227756268/prodej-pozemku-ku-labutice-3.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=16.858947&y=49.542014&z=17&source=coor&id=16.858947,49.542014",
-        "link": "https://reality.bazos.cz/inzerat/227756268/prodej-pozemku-ku-labutice-3.php",
-        "verdict": "primary_conditional",
-        "suitability_tier": "primary_conditional",
-        "pin_color": "#1565c0",
-        "marker-color": "#1565c0",
-        "flags": [
-          "LIKELY_NONBUILDABLE",
-          "CO_OWNERSHIP"
-        ],
-        "druh_pozemku": "orná půda"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.859241,
-          49.546187
-        ]
-      },
-      "properties": {
-        "title": "Prodej pozemku k.ú. Labutice (2): 33 000",
-        "price": 33000,
-        "price_label": "33 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/227756265/prodej-pozemku-ku-labutice-2.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=16.859241&y=49.546187&z=17&source=coor&id=16.859241,49.546187",
-        "link": "https://reality.bazos.cz/inzerat/227756265/prodej-pozemku-ku-labutice-2.php",
-        "verdict": "primary_conditional",
-        "suitability_tier": "primary_conditional",
-        "pin_color": "#1565c0",
-        "marker-color": "#1565c0",
-        "flags": [
-          "LIKELY_NONBUILDABLE",
-          "CO_OWNERSHIP"
-        ],
-        "druh_pozemku": "orná půda"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          17.914657,
-          49.24744
-        ]
-      },
-      "properties": {
-        "title": "Prodej pozemku v k.ú. Lutonina: 415 000",
-        "price": 415000,
-        "price_label": "415 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/227756262/prodej-pozemku-v-ku-lutonina.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=17.914657&y=49.24744&z=17&source=coor&id=17.914657,49.24744",
-        "link": "https://reality.bazos.cz/inzerat/227756262/prodej-pozemku-v-ku-lutonina.php",
-        "verdict": "secondary",
-        "suitability_tier": "secondary",
-        "pin_color": "#f9a825",
-        "marker-color": "#f9a825",
-        "flags": [
-          "SECONDARY_ONLY",
-          "LIKELY_NONBUILDABLE"
-        ],
-        "druh_pozemku": "lesní pozemek"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.72975,
-          49.353026
-        ]
-      },
-      "properties": {
-        "title": "Prodej lesního pozemku v k.ú. Svéradice: 99 000",
-        "price": 99000,
-        "price_label": "99 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/227756260/prodej-lesniho-pozemku-v-ku-sveradice.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=13.72975&y=49.353026&z=17&source=coor&id=13.72975,49.353026",
-        "link": "https://reality.bazos.cz/inzerat/227756260/prodej-lesniho-pozemku-v-ku-sveradice.php",
-        "verdict": "secondary",
-        "suitability_tier": "secondary",
-        "pin_color": "#f9a825",
-        "marker-color": "#f9a825",
-        "flags": [
-          "RADON_HIGH",
-          "SECONDARY_ONLY",
-          "LIKELY_NONBUILDABLE",
-          "CO_OWNERSHIP"
-        ],
-        "druh_pozemku": "lesní pozemek"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.87642,
-          49.631138
-        ]
-      },
-      "properties": {
-        "title": "Prodej lesních pozemků k.ú. Ponikev: 317 000",
-        "price": 317000,
-        "price_label": "317 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/227756259/prodej-lesnich-pozemku-ku-ponikev.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=16.87642&y=49.631138&z=17&source=coor&id=16.87642,49.631138",
-        "link": "https://reality.bazos.cz/inzerat/227756259/prodej-lesnich-pozemku-ku-ponikev.php",
-        "verdict": "secondary",
-        "suitability_tier": "secondary",
-        "pin_color": "#f9a825",
-        "marker-color": "#f9a825",
-        "flags": [
-          "PROTECTED_AREA",
-          "SECONDARY_ONLY"
-        ],
-        "druh_pozemku": "lesní pozemek"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.017081,
-          49.469702
-        ]
-      },
-      "properties": {
-        "title": "Prodej lesních pozemků v k.ú. Milavče: 185 000",
-        "price": 185000,
-        "price_label": "185 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/227756257/prodej-lesnich-pozemku-v-ku-milavce.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=13.017081&y=49.469702&z=17&source=coor&id=13.017081,49.469702",
-        "link": "https://reality.bazos.cz/inzerat/227756257/prodej-lesnich-pozemku-v-ku-milavce.php",
-        "verdict": "secondary",
-        "suitability_tier": "secondary",
-        "pin_color": "#f9a825",
-        "marker-color": "#f9a825",
-        "flags": [
-          "SECONDARY_ONLY",
-          "LIKELY_NONBUILDABLE"
-        ],
-        "druh_pozemku": "lesní pozemek"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.938946,
-          50.121219
-        ]
-      },
-      "properties": {
-        "title": "Prodej lesních pozemků k.ú. Poříčany: 272 000",
-        "price": 272000,
-        "price_label": "272 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/227756254/prodej-lesnich-pozemku-ku-poricany.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=14.938946&y=50.121219&z=17&source=coor&id=14.938946,50.121219",
-        "link": "https://reality.bazos.cz/inzerat/227756254/prodej-lesnich-pozemku-ku-poricany.php",
-        "verdict": "secondary",
-        "suitability_tier": "secondary",
-        "pin_color": "#f9a825",
-        "marker-color": "#f9a825",
-        "flags": [
-          "SECONDARY_ONLY",
-          "LIKELY_NONBUILDABLE",
-          "CO_OWNERSHIP"
-        ],
-        "druh_pozemku": "lesní pozemek"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          18.092969,
-          49.880885
-        ]
-      },
-      "properties": {
-        "title": "Prodej lesních pozemků v k.ú. Velká Polom (2): 144 000",
-        "price": 144000,
-        "price_label": "144 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/227756249/prodej-lesnich-pozemku-v-ku-velka-polom-2.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=18.092969&y=49.880885&z=17&source=coor&id=18.092969,49.880885",
-        "link": "https://reality.bazos.cz/inzerat/227756249/prodej-lesnich-pozemku-v-ku-velka-polom-2.php",
-        "verdict": "secondary",
-        "suitability_tier": "secondary",
-        "pin_color": "#f9a825",
-        "marker-color": "#f9a825",
-        "flags": [
-          "SECONDARY_ONLY",
-          "LIKELY_NONBUILDABLE"
-        ],
-        "druh_pozemku": "lesní pozemek"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          18.088113,
-          49.8763
-        ]
-      },
-      "properties": {
-        "title": "Prodej lesních pozemků v k.ú. Velká Polom: 57 000",
-        "price": 57000,
-        "price_label": "57 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/227756248/prodej-lesnich-pozemku-v-ku-velka-polom.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=18.088113&y=49.8763&z=17&source=coor&id=18.088113,49.8763",
-        "link": "https://reality.bazos.cz/inzerat/227756248/prodej-lesnich-pozemku-v-ku-velka-polom.php",
-        "verdict": "secondary",
-        "suitability_tier": "secondary",
-        "pin_color": "#f9a825",
-        "marker-color": "#f9a825",
-        "flags": [
-          "NARROW_PLOT",
-          "SECONDARY_ONLY",
-          "LIKELY_NONBUILDABLE"
-        ],
-        "druh_pozemku": "lesní pozemek"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           14.869171,
           50.330679
         ]
@@ -124448,34 +123821,6 @@
           "LIKELY_NONBUILDABLE"
         ],
         "druh_pozemku": "ostatní plocha"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.271422,
-          50.469058
-        ]
-      },
-      "properties": {
-        "title": "Prodej lesních pozemků k.ú. Chodouny: 205 000",
-        "price": 205000,
-        "price_label": "205 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/227757083/prodej-lesnich-pozemku-ku-chodouny.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=14.271422&y=50.469058&z=17&source=coor&id=14.271422,50.469058",
-        "link": "https://reality.bazos.cz/inzerat/227757083/prodej-lesnich-pozemku-ku-chodouny.php",
-        "verdict": "secondary",
-        "suitability_tier": "secondary",
-        "pin_color": "#f9a825",
-        "marker-color": "#f9a825",
-        "flags": [
-          "SECONDARY_ONLY",
-          "LIKELY_NONBUILDABLE"
-        ],
-        "druh_pozemku": "lesní pozemek"
       }
     },
     {
@@ -124620,25 +123965,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.238722,
-          48.888225
-        ]
-      },
-      "properties": {
-        "title": "Prodej pole 2612 m² — Sudoměřice, Hodonín, Jihomoravský kraj",
-        "price": 110000,
-        "price_label": "110 000 Kč",
-        "source": "sreality",
-        "guid": "sreality:1723159372",
-        "mapy_url": "https://mapy.cz/zakladni?x=17.238722&y=48.888225&z=17&source=coor&id=17.238722,48.888225",
-        "link": "https://www.sreality.cz/detail/prodej/pozemek/pole/sudomerice-sudomerice-/1723159372"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           16.835942,
           49.483515
         ]
@@ -124689,62 +124015,6 @@
         "guid": "sreality:4155921228",
         "mapy_url": "https://mapy.cz/zakladni?x=14.751401&y=49.325325&z=17&source=coor&id=14.751401,49.325325",
         "link": "https://www.sreality.cz/detail/prodej/pozemek/louka/kosice-kosice-/4155921228"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.592216,
-          49.658935
-        ]
-      },
-      "properties": {
-        "title": "Prodej chalupy 111 m², pozemek 911 m² — Kornatice, Rokycany, Plzeňský kraj",
-        "price": 695000,
-        "price_label": "695 000 Kč",
-        "source": "chata",
-        "guid": "chata:2004570188",
-        "mapy_url": "https://mapy.cz/zakladni?x=13.592216&y=49.658935&z=17&source=coor&id=13.592216,49.658935",
-        "link": "https://www.sreality.cz/detail/prodej/dum/chalupa/kornatice-kornatice-/2004570188",
-        "verdict": "primary_candidate",
-        "suitability_tier": "primary_candidate",
-        "pin_color": "#2e7d32",
-        "marker-color": "#2e7d32",
-        "flags": [
-          "LOW_CONFIDENCE_LOCATION",
-          "SMALL_PLOT"
-        ],
-        "druh_pozemku": "zahrada"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.602269,
-          49.440748
-        ]
-      },
-      "properties": {
-        "title": "Prodej lesního pozemku k.ú. Bořitov: 41 000",
-        "price": 41000,
-        "price_label": "41 000 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/227758105/prodej-lesniho-pozemku-ku-boritov.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=16.602269&y=49.440748&z=17&source=coor&id=16.602269,49.440748",
-        "link": "https://reality.bazos.cz/inzerat/227758105/prodej-lesniho-pozemku-ku-boritov.php",
-        "verdict": "secondary",
-        "suitability_tier": "secondary",
-        "pin_color": "#f9a825",
-        "marker-color": "#f9a825",
-        "flags": [
-          "SECONDARY_ONLY",
-          "LIKELY_NONBUILDABLE"
-        ],
-        "druh_pozemku": "lesní pozemek"
       }
     },
     {
@@ -145833,6 +145103,92 @@
           "ZPF_SOIL",
           "CO_OWNERSHIP",
           "LIKELY_NONBUILDABLE"
+        ],
+        "druh_pozemku": "ostatní plocha"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.555807,
+          50.055347
+        ]
+      },
+      "properties": {
+        "title": "Prodám lesní pozemky v k.ú. Břehy: 71 000",
+        "price": 71000,
+        "price_label": "71 000 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/228196603/prodam-lesni-pozemky-v-ku-brehy.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=15.555807&y=50.055347&z=17&source=coor&id=15.555807,50.055347",
+        "link": "https://reality.bazos.cz/inzerat/228196603/prodam-lesni-pozemky-v-ku-brehy.php",
+        "verdict": "secondary",
+        "suitability_tier": "secondary",
+        "pin_color": "#f9a825",
+        "marker-color": "#f9a825",
+        "flags": [
+          "FLOOD_HAZARD",
+          "SECONDARY_ONLY",
+          "LIKELY_NONBUILDABLE",
+          "CO_OWNERSHIP"
+        ],
+        "druh_pozemku": "lesní pozemek"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.627409,
+          49.788232
+        ]
+      },
+      "properties": {
+        "title": "Prodej pozemku 6 470 m²: 198 000",
+        "price": 198000,
+        "price_label": "198 000 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/228197406/prodej-pozemku-6-470-m.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=17.627409&y=49.788232&z=17&source=coor&id=17.627409,49.788232",
+        "link": "https://reality.bazos.cz/inzerat/228197406/prodej-pozemku-6-470-m.php",
+        "verdict": "primary_candidate",
+        "suitability_tier": "primary_candidate",
+        "pin_color": "#2e7d32",
+        "marker-color": "#2e7d32",
+        "flags": [
+          "LIKELY_NONBUILDABLE"
+        ],
+        "druh_pozemku": "ostatní plocha"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.093796,
+          49.516266
+        ]
+      },
+      "properties": {
+        "title": "Prodej lesa 3858 m² — Čelechovice na Hané, Prostějov, Olomoucký kraj",
+        "price": 360000,
+        "price_label": "360 000 Kč",
+        "source": "sreality",
+        "guid": "sreality:1650282572",
+        "mapy_url": "https://mapy.cz/zakladni?x=17.093796&y=49.516266&z=17&source=coor&id=17.093796,49.516266",
+        "link": "https://www.sreality.cz/detail/prodej/pozemek/les/celechovice-na-hane-celechovice-na-hane-/1650282572",
+        "verdict": "primary_candidate",
+        "suitability_tier": "primary_candidate",
+        "pin_color": "#2e7d32",
+        "marker-color": "#2e7d32",
+        "flags": [
+          "ZPF_SOIL",
+          "LOW_CONFIDENCE_LOCATION",
+          "PIN_HIT_COMMON_LAND"
         ],
         "druh_pozemku": "ostatní plocha"
       }

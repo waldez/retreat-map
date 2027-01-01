@@ -126080,34 +126080,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.23841,
-          49.310704
-        ]
-      },
-      "properties": {
-        "title": "Prodej 1/3 na pozemcích 10 552 m², 19 Kč/m²: 66 829",
-        "price": 66829,
-        "price_label": "66 829 Kč",
-        "source": "bazos",
-        "guid": "bazos:https://reality.bazos.cz/inzerat/227982193/prodej-13-na-pozemcich-10-552-m-19-kcm.php",
-        "mapy_url": "https://mapy.cz/zakladni?x=16.23841&y=49.310704&z=17&source=coor&id=16.23841,49.310704",
-        "link": "https://reality.bazos.cz/inzerat/227982193/prodej-13-na-pozemcich-10-552-m-19-kcm.php",
-        "verdict": "primary_conditional",
-        "suitability_tier": "primary_conditional",
-        "pin_color": "#1565c0",
-        "marker-color": "#1565c0",
-        "flags": [
-          "LIKELY_NONBUILDABLE",
-          "CO_OWNERSHIP"
-        ],
-        "druh_pozemku": "trvalý travní porost"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           13.701143,
           49.255874
         ]
@@ -145235,6 +145207,63 @@
           "POOR_ACCESS",
           "SUITABILITY_UNKNOWN",
           "LIKELY_NONBUILDABLE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.148036,
+          49.495005
+        ]
+      },
+      "properties": {
+        "title": "Prodej lesních pozemků k.ú. Držovice na Moravě: 104 000",
+        "price": 104000,
+        "price_label": "104 000 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/228400097/prodej-lesnich-pozemku-ku-drzovice-na-morave.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=17.148036&y=49.495005&z=17&source=coor&id=17.148036,49.495005",
+        "link": "https://reality.bazos.cz/inzerat/228400097/prodej-lesnich-pozemku-ku-drzovice-na-morave.php",
+        "verdict": "unknown",
+        "suitability_tier": "unknown",
+        "pin_color": "#757575",
+        "marker-color": "#757575",
+        "flags": [
+          "ZPF_SOIL",
+          "SUITABILITY_UNKNOWN",
+          "LIKELY_NONBUILDABLE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.194087,
+          49.360064
+        ]
+      },
+      "properties": {
+        "title": "Prodej lesního pozemku k.ú. Libkova Voda: 45 000",
+        "price": 45000,
+        "price_label": "45 000 Kč",
+        "source": "bazos",
+        "guid": "bazos:https://reality.bazos.cz/inzerat/228400524/prodej-lesniho-pozemku-ku-libkova-voda.php",
+        "mapy_url": "https://mapy.cz/zakladni?x=15.194087&y=49.360064&z=17&source=coor&id=15.194087,49.360064",
+        "link": "https://reality.bazos.cz/inzerat/228400524/prodej-lesniho-pozemku-ku-libkova-voda.php",
+        "verdict": "unknown",
+        "suitability_tier": "unknown",
+        "pin_color": "#757575",
+        "marker-color": "#757575",
+        "flags": [
+          "POOR_ACCESS",
+          "SUITABILITY_UNKNOWN",
+          "LIKELY_NONBUILDABLE",
+          "CO_OWNERSHIP"
         ]
       }
     }
